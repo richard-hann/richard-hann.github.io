@@ -1,6 +1,6 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Fri, 20 Nov 2026 09:23:00 GMT",
+ "last_modified": "Sat, 28 Nov 2026 14:12:01 GMT",
  "publications_title": "Publications (Total: 92 / Journal: 25 / Conference: 45 / Book chapters: 1 / Other: 21)",
  "presentations_title": "Presentations and Invited Talks (Total: 50 presentations)",
  "datasets_title": "Datasets (Total: 21 datasets)",
@@ -749,13 +749,15 @@
    "year": ""
   }
  ],
- "funding_title": "Funding (16× National: 56.1MNOK & 4× EU: 2.4MEUR)",
- "funding_header": "16× National: 56.1MNOK & 4× EU: 2.4MEUR",
+ "funding_title": "Funding (18× National: 58.8MNOK & 4× EU: 2.4MEUR)",
+ "funding_header": "18× National: 58.8MNOK & 4× EU: 2.4MEUR",
  "funding": [
+  "Svalbard Integrated Arctic Earth Observing System, 2026, Access Call: <a href=\"https://sios-svalbard.org/RIAccess2026\">High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap).</a> 250kNOK. Co-principal investigator.",
   "Clean Aviation, HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-01: <a href=\"https://doi.org/10.3030/101353981\">Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA)</a>. 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
   "Horizon Europe, 2026-2030, HORIZON-INFRA-2025-01-TECH-01: <a href=\"https://doi.org/10.3030/101293120\">Advancing Climate-Neutral Research in the Arctic and Sub-Arctic Regions (SUSTAIN-ARCTIC)</a>. 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
   "Research Council of Norway, 2026-2029, project number 359116. <a href=\"https://prosjektbanken.forskningsradet.no/project/FORISS/359116\">Industrial PhD on Ice Detection with LiDAR</a>. 4.6MNOK. Co-principal investigator.",
   "Research Council of Norway, 2025-2030, project number 357451. <a href=\"https://www.ntnu.edu/ncei\">Norwegian Centre for Embodied AI (NCEI)</a>. 5.0MNOK (total 200MNOK). Co-principal investigator.",
+  "Svalbard Integrated Arctic Earth Observing System, 2025, Access Call: <a href=\"https://sios-svalbard.org/RIAccess2025\">Long-term monitoring of Borebreen's surge</a>. 200kNOK. Co-principal investigator.",
   "European Defense Fund, 2024-2027, EDF-2023-DA-C4ISR-TRPAS: <a href=\"https://defence-industry-space.ec.europa.eu/document/download/8817c0c4-dedb-46e2-9d02-30be8da42b24_en?filename=EDF-2023-DA-C4ISR-TRPAS%20ACTUS.pdf\">Advanced Capabilities &amp; Certification for Tactical UAV Systems (ACTUS)</a>. 0.6MEUR (total 42.0MEUR). Co-principal investigator.",
   "European Defense Fund, 2023-2026, EDF-2022-LS-RA-SMERO-NT-TDRIC: <a href=\"https://defence-industry-space.ec.europa.eu/system/files/2023-06/TDRIC-Factsheet_EDF22.pdf\">Tactical Drones in Rain and Icing Conditions (TDRIC)</a>. 0.8MEUR (total 4.0MEUR). Co-principal investigator.",
   "Research Council of Norway, 2024-2027, project number 350469. <a href=\"https://prosjektbanken.forskningsradet.no/project/FORISS/350469\">Zero Ice Shield: D•ICE Ice Protection for Aviation's Green Evolution</a>. 9.1MNOK. Co-principal investigator.",
@@ -774,6 +776,14 @@
   "Svalbard Integrated Arctic Earth Observing System, 2020, SESS Report 2020: <a href=\"https://sios-svalbard.org/SESS_Issue3\">Scientific Applications of Unmanned Vehicles in Svalbard</a>. 240kNOK. Principal investigator."
  ],
  "funding_cards": [
+  {
+   "title": "High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap)",
+   "url": "https://sios-svalbard.org/RIAccess2026",
+   "meta": "Svalbard Integrated Arctic Earth Observing System, 2026, Access Call · 250kNOK · Co-principal investigator",
+   "doi": "",
+   "cite": "",
+   "year": ""
+  },
   {
    "title": "Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA)",
    "url": "https://doi.org/10.3030/101353981",
@@ -802,6 +812,14 @@
    "title": "Norwegian Centre for Embodied AI (NCEI)",
    "url": "https://www.ntnu.edu/ncei",
    "meta": "Research Council of Norway, 2025-2030, project number 357451. · 5.0MNOK (total 200MNOK) · Co-principal investigator",
+   "doi": "",
+   "cite": "",
+   "year": ""
+  },
+  {
+   "title": "Long-term monitoring of Borebreen's surge",
+   "url": "https://sios-svalbard.org/RIAccess2025",
+   "meta": "Svalbard Integrated Arctic Earth Observing System, 2025, Access Call · 200kNOK · Co-principal investigator",
    "doi": "",
    "cite": "",
    "year": ""
@@ -1064,7 +1082,7 @@
   "EUROCAE (European Organisation for Civil Aviation Equipment), <a href=\"https://www.eurocae.net/about-us/working-groups/\">WG-112 SG-4</a> Vertical Take-off and Landing (VTOL). 2022 – today.",
   "SAE Technical Committee – Aircraft Icing Technology (<a href=\"https://www.sae.org/works/committeeHome.do?comtID=TEAAC9C\">AC-9C</a>). 2018 – today.",
   "Svalbard Integrated Arctic Earth Observing System. <a href=\"https://sios-svalbard.org/SOAG\">Science Optimisation Advisory Group</a> and <a href=\"https://sios-svalbard.org/RSWG\">Remote Sensing Working Group</a>. 2022 – today.",
-  "Conference host of the 1st and 2nd <a href=\"http://www.uavicingworkshop.com/\">International Workshop on UAV Icing</a>. 2022 &amp; 2024.",
+  "Conference host of the <a href=\"http://www.uavicingworkshop.com/\">International Workshop on UAV Icing</a> conference series. 2022, 2024, and 2026.",
   "Session chair for <a href=\"https://www.aiaa.org/aviation\">AIAA Aviation Forum</a>, 2022 &amp; 2024.",
   "Scientific committee member for the <a href=\"https://en.uit.no/tavla/artikkel/804104/iwasi_conference\">20th International Workshop on Atmospheric Icing of Structures (IWAS)</a> in Narvik, 2024.",
   "Scientific committee member for the <a href=\"https://sites.google.com/view/isarra2023/home?authuser=0\">8th ISARRA (International Society for Atmospheric Research using Remotely Piloted Aircraft) conference</a> in Bergen. 2023.",

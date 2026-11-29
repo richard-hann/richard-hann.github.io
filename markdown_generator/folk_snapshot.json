@@ -2266,8 +2266,19 @@
    ]
   },
   "Funding": {
-   "title": "Funding (16× National: 56.1MNOK & 4× EU: 2.4MEUR)",
+   "title": "Funding (18× National: 58.8MNOK & 4× EU: 2.4MEUR)",
    "items": [
+    {
+     "y": "",
+     "t": "Svalbard Integrated Arctic Earth Observing System, 2026, Access Call: High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap). 250kNOK. Co-principal investigator.",
+     "links": [
+      [
+       "High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap).",
+       "https://sios-svalbard.org/RIAccess2026"
+      ]
+     ],
+     "entry": true
+    },
     {
      "y": "",
      "t": "Clean Aviation, HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-01: Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA). 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
@@ -2308,6 +2319,17 @@
       [
        "Norwegian Centre for Embodied AI (NCEI)",
        "https://www.ntnu.edu/ncei"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Svalbard Integrated Arctic Earth Observing System, 2025, Access Call: Long-term monitoring of Borebreen's surge. 200kNOK. Co-principal investigator.",
+     "links": [
+      [
+       "Long-term monitoring of Borebreen's surge",
+       "https://sios-svalbard.org/RIAccess2025"
       ]
      ],
      "entry": true
@@ -2683,7 +2705,7 @@
     },
     {
      "y": "",
-     "t": "Conference host of the 1st and 2nd International Workshop on UAV Icing. 2022 & 2024.",
+     "t": "Conference host of the International Workshop on UAV Icing conference series. 2022, 2024, and 2026.",
      "links": [
       [
        "International Workshop on UAV Icing",
@@ -2869,5 +2891,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Fri, 20 Nov 2026 09:23:00 GMT"
+ "lastModified": "Sat, 28 Nov 2026 14:12:01 GMT"
 }
