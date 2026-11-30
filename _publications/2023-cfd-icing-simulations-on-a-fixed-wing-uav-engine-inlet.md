@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-cfd-icing-simulations-on-a-fixed-wing-uav-engine-inlet
 date: 2023-01-01
 year: 2023
-order: 49
+order: 50
 authors: 'Wurst, L., Wallisch, J., <b>Hann, R.</b>'
 venue: 'Deutscher Luft- und Raumfahrtkongress (DLRK)'
 doi: '10.25967/610455'

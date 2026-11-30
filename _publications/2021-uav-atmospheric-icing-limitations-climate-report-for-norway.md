@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2021-uav-atmospheric-icing-limitations-climate-report-for-norway
 date: 2021-01-01
 year: 2021
-order: 63
+order: 64
 authors: 'Sørensen, K.L., Borup, K.T., <b>Hann, R.</b>, Bernstein, B., Hansbø, M.'
 venue: 'Report. UBIQ Aerospace'
 doi: ''

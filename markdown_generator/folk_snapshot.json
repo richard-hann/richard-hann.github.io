@@ -12,7 +12,7 @@
  ],
  "sections": {
   "Publications": {
-   "title": "Publications (Total: 92 / Journal: 25 / Conference: 45 / Book chapters: 1 / Other: 21)",
+   "title": "Publications (Total: 93 / Journal: 26 / Conference: 45 / Book chapters: 1 / Other: 21)",
    "items": [
     {
      "y": "2027",
@@ -142,6 +142,17 @@
       [
        "Low-Reynolds-number ice-shape validation data for icing-CFD codes, with application to FENSAP-ICE",
        "https://doi.org/10.1016/j.coldregions.2026.105119"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "2026",
+     "t": "Løw-Hansen, B., Lindner, M., Johansen, T.A., Hann, R., Deiler, C. (2026). UAV icing: system identification of leading-edge rime-ice effects on a small fixed-wing drone. The Aeronautical Journal, First View, pp. 1–31. doi.org/10.1017/aer.2026.10234.",
+     "links": [
+      [
+       "UAV icing: system identification of leading-edge rime-ice effects on a small fixed-wing drone",
+       "https://doi.org/10.1017/aer.2026.10234"
       ]
      ],
      "entry": true
@@ -1049,7 +1060,7 @@
    "lastYear": "2012"
   },
   "Presentations": {
-   "title": "Presentations and Invited Talks (Total: 50 presentations)",
+   "title": "Presentations and Invited Talks (Total: 53 presentations)",
    "items": [
     {
      "y": "2027",
@@ -1084,6 +1095,18 @@
     {
      "y": "2026",
      "t": "Guenzel, L., Hann, R., Lockhart, K. B., Kleber, G., Ludvigsen, M. (2026). Observing Marine-Terminating Glaciers: A Combined Aerial and Underwater Methodology in Ice-Covered Fjords. 2026 Ocean Sciences Meeting. AGU.",
+     "links": [],
+     "entry": true
+    },
+    {
+     "y": "2026",
+     "t": "Hann, R., (2026). TBD. Keynote presentation, 3nd International UAV Icing Workshop, Vienna.",
+     "links": [],
+     "entry": true
+    },
+    {
+     "y": "2026",
+     "t": "Hann, R., (2026). TBD. Technical presentation, 3nd International UAV Icing Workshop, Vienna.",
      "links": [],
      "entry": true
     },
@@ -1415,6 +1438,12 @@
      "entry": true
     },
     {
+     "y": "2015",
+     "t": "Hann, R. (2015). Simulating iced wind turbine noise. Winterwind Conference, Luleå.",
+     "links": [],
+     "entry": true
+    },
+    {
      "y": "2014",
      "t": "Hann, R. (2014). Simulation and validation of the aerodynamic performance of iced wind turbine airfoils. Winterwind Conference, Sundsvall.",
      "links": [],
@@ -1435,8 +1464,19 @@
    "lastYear": "2012"
   },
   "Datasets": {
-   "title": "Datasets (Total: 21 datasets)",
+   "title": "Datasets (Total: 22 datasets)",
    "items": [
+    {
+     "y": "",
+     "t": "Løw-Hansen, B., Hann, R., Lindner, M.J. (2026). Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV, Dataset. DataverseNO, Version 1. doi.org/10.18710/NNHVBP",
+     "links": [
+      [
+       "Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV",
+       "https://doi.org/10.18710/NNHVBP"
+      ]
+     ],
+     "entry": true
+    },
     {
      "y": "",
      "t": "Hann, R. (2026). Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.22881363",
@@ -2891,5 +2931,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Sat, 28 Nov 2026 14:12:01 GMT"
+ "lastModified": "Sun, 29 Nov 2026 18:43:29 GMT"
 }

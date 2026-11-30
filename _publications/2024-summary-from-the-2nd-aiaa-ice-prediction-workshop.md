@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-summary-from-the-2nd-aiaa-ice-prediction-workshop
 date: 2024-01-01
 year: 2024
-order: 28
+order: 29
 authors: 'Laurendeau, E., Blanchet, M., Zayni, M.K., <b>Hann, R.</b>, Radenac, E., Mussa I, Pueyo A.'
 venue: 'AIAA 2024-3604. AIAA Aviation Forum and Ascend'
 doi: '10.2514/6.2024-3604'

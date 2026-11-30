@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-requirements-for-uav-operations-in-cold-climates-and-icing-c
 date: 2024-01-01
 year: 2024
-order: 18
+order: 19
 authors: '<b>Hann, R.</b>, Borup, K.T.'
 venue: 'Report. UBIQ Aerospace'
 doi: ''

@@ -5,7 +5,7 @@ category: theses
 permalink: /publication/2013-aeroakustische-analyse-vereister-profile-einer-windenergiean
 date: 2013-01-01
 year: 2013
-order: 92
+order: 93
 authors: '<b>Hann, R.</b>'
 venue: 'Diplomarbeit/ Final-year thesis. University of Stuttgart'
 doi: ''

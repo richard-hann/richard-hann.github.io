@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2023-how-many-reindeer-uav-surveys-as-an-alternative-to-helicopte
 date: 2023-01-01
 year: 2023
-order: 34
+order: 35
 authors: 'Paulsen, I.M.G., Pedersen, Å.Ø., <b>Hann, R.</b>, Blanchet, M.-A., Eischeid, I., Van Hazendonk, C., Ravolainen, V.T., Stien, A., Le Moullec, M.'
 venue: 'Remote Sensing, 15(1), 9'
 doi: '10.3390/rs15010009'

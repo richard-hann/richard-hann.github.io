@@ -6,7 +6,7 @@ permalink: /talks/2025-arctic-drone-applications-for-fair-data-management
 venue: 'Invited speaker, NTNU Research Data Infrastructure Day, Trondheim'
 date: 2025-01-01
 year: 2025
-order: 7
+order: 9
 authors: '<b>Hann, R.</b>'
 doi: ''
 location: 'Trondheim'

@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2021-historic-atmospheric-organochlorine-pesticide-and-halogenate
 date: 2021-01-01
 year: 2021
-order: 68
+order: 69
 authors: 'Hermanson, M.H., Isaksson, E., <b>Hann, R.</b>, Ruggirello, R.M., Teixeira, C., Muir, D.C.G.'
 venue: 'ACS Earth Space Chem, 5, 9, 2534–2543'
 doi: '10.1021/acsearthspacechem.1c00211'

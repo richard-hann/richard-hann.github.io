@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-aerospace-developments-vol-2
 date: 2024-01-01
 year: 2024
-order: 29
+order: 30
 authors: 'Walthall, R., David, A., Farell, J., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'SAE Technical Paper EPRCOMPV302023'
 doi: ''

@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2022-update-to-scientific-applications-of-unmanned-vehicles-in-sv
 date: 2022-01-01
 year: 2022
-order: 51
+order: 52
 authors: '<b>Hann, R.</b>, Betlem, P., Deja, K., Hartvich, F., Jonassen, M., Lampert, A., Laska, M., Sobota, I., Storvold, R., Zagórski P.'
 venue: 'SESS Report 2021, Svalbard Integrated Arctic Earth Observing System'
 doi: '10.5281/zenodo.5751959'

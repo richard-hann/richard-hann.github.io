@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-2nd-international-uav-icing-workshop-book-of-abstracts
 date: 2024-01-01
 year: 2024
-order: 31
+order: 32
 authors: '<b>Hann, R.</b> (Ed.)'
 venue: 'UAV Icing Workshop, Trondheim, Norway'
 doi: '10.5281/zenodo.14274740'

@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-uav-icing-intercycle-ice-effects-on-aerodynamic-performance
 date: 2023-01-01
 year: 2023
-order: 38
+order: 39
 authors: 'Wallisch, J., <b>Hann, R.</b>'
 venue: 'SAE International Conference on Icing of Aircraft, Engines, and Structures'
 doi: '10.4271/2023-01-1400'

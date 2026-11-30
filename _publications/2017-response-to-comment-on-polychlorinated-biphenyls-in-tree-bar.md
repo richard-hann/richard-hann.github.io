@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2017-response-to-comment-on-polychlorinated-biphenyls-in-tree-bar
 date: 2017-01-01
 year: 2017
-order: 86
+order: 87
 authors: 'Hermanson, M.H., <b>Hann, R.</b>, Johnson, G.W.'
 venue: 'Environmental Science & Technology. 2017, 51, 8206−8207'
 doi: '10.1021/acs.est.7b01688'

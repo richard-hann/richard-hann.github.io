@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2025-modeling-and-identification-of-a-small-fixed-wing-uav-using
 date: 2025-01-01
 year: 2025
-order: 15
+order: 16
 authors: 'Løw-Hansen, B., <b>Hann, R.</b>, Gryte, K., Johansen, T.A., Deiler, C.'
 venue: 'CEAS Aeronautical Journal, Volume 16, pages 501–523'
 doi: '10.1007/s13272-025-00816-3'

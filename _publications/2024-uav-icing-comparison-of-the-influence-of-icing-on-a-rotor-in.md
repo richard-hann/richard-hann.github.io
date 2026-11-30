@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-uav-icing-comparison-of-the-influence-of-icing-on-a-rotor-in
 date: 2024-01-01
 year: 2024
-order: 22
+order: 23
 authors: 'Müller, N.C., <b>Hann, R.</b>'
 venue: '20th International Workshop on Atmospheric Icing of Structures (IWAIS)'
 doi: ''

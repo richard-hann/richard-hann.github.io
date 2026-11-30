@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2021-uav-icing-the-influence-of-airspeed-and-chord-length-on-perf
 date: 2021-01-01
 year: 2021
-order: 64
+order: 65
 authors: '<b>Hann, R.</b>, Johansen, T.A.'
 venue: 'Aircraft Engineering and Aerospace Technology, Vol. 93, No. 5'
 doi: '10.1108/AEAT-06-2020-0127'

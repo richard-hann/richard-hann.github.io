@@ -6,7 +6,7 @@ permalink: /talks/2025-drones-in-the-arctic-cold-climate-challenges-for-uavs
 venue: 'Invited speaker, Cold Weather Operations Conference (CWOC), Hamar'
 date: 2025-01-01
 year: 2025
-order: 10
+order: 12
 authors: '<b>Hann, R.</b>'
 doi: ''
 location: 'Hamar'

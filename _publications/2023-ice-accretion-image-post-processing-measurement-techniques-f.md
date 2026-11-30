@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2023-ice-accretion-image-post-processing-measurement-techniques-f
 date: 2023-01-01
 year: 2023
-order: 44
+order: 45
 authors: 'Enache, A., Wallisch, J., van Beeck, J., Hendrick, P., <b>Hann, R.</b>'
 venue: 'Aerospace, 10(5), 451'
 doi: '10.3390/aerospace10050451'

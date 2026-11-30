@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-uav-icing-a-survey-of-recent-developments-in-ice-detection-m
 date: 2023-01-01
 year: 2023
-order: 48
+order: 49
 authors: 'Løw-Hansen, B., <b>Hann, R.</b>, Stovner, B.N., Johansen, T.A.'
 venue: '22nd IFAC World Congress, Yokohama'
 doi: ''

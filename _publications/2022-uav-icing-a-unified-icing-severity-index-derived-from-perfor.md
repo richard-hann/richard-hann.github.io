@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-uav-icing-a-unified-icing-severity-index-derived-from-perfor
 date: 2022-01-01
 year: 2022
-order: 54
+order: 55
 authors: 'Cheung, M., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2022-3906'

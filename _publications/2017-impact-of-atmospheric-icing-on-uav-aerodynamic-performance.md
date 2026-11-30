@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2017-impact-of-atmospheric-icing-on-uav-aerodynamic-performance
 date: 2017-01-01
 year: 2017
-order: 88
+order: 89
 authors: '<b>Hann, R.</b>, Wenz, A., Gryte, K., &amp; Johansen, T.A.'
 venue: 'In 2017 Workshop on Research, Education and Development of Unmanned Aerial Systems (RED-UAS), pp. 66-71. IEEE'
 doi: '10.1109/RED-UAS.2017.8101645'

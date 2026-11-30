@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-uav-icing-experimental-validation-data-for-predicting-ice-sh
 date: 2023-01-01
 year: 2023
-order: 37
+order: 38
 authors: '<b>Hann, R.</b>, Müller, N.C., Lindner, M., Wallisch, J.'
 venue: 'SAE International Conference on Icing of Aircraft, Engines, and Structures'
 doi: '10.4271/2023-01-1372'

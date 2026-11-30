@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2020-design-of-a-low-speed-icing-wind-tunnel-for-uavs
 date: 2020-01-01
 year: 2020
-order: 72
+order: 73
 authors: 'Wallisch, J., <b>Hann, R.</b>'
 venue: 'Deutsche Gesellschaft für Luft- und Raumfahrt'
 doi: '10.25967/530188'

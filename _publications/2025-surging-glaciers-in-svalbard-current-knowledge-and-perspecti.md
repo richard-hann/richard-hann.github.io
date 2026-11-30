@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2025-surging-glaciers-in-svalbard-current-knowledge-and-perspecti
 date: 2025-01-01
 year: 2025
-order: 13
+order: 14
 authors: 'Harcourt, W.D., Pearce, D.M., Gajek, W., Lovell, H., Luckman, A., Benn, D., Kohler, J., Kääb, A., <b>Hann, R.</b>'
 venue: 'SESS Report 2024, Svalbard Integrated Arctic Earth Observing System'
 doi: '10.5281/zenodo.14425522'

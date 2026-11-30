@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-icing-impact-on-uas-and-aam-operations-in-selected-us-metrop
 date: 2024-01-01
 year: 2024
-order: 33
+order: 34
 authors: 'Borup, K.T., <b>Hann, R.</b>, Sørensen, K.L., Bernstein, B., Pellicano, P.'
 venue: 'Report. UBIQ Aerospace'
 doi: ''

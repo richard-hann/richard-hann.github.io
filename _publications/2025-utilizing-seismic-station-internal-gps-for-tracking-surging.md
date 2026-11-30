@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2025-utilizing-seismic-station-internal-gps-for-tracking-surging
 date: 2025-01-01
 year: 2025
-order: 16
+order: 17
 authors: 'Gajek, W., Luckman, A., Harcourt, W., Pearce, D., <b>Hann, R.</b>'
 venue: 'Journal of Glaciology, Volume 71'
 doi: '10.1017/jog.2025.30'

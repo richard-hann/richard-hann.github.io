@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-uav-icing-experimental-investigation-of-ice-shedding-times-w
 date: 2022-01-01
 year: 2022
-order: 55
+order: 56
 authors: 'Wallisch, J., <b>Hann, R.</b>'
 venue: 'AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2022-3905'

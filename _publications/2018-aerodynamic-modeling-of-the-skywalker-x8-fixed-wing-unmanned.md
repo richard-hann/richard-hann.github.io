@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2018-aerodynamic-modeling-of-the-skywalker-x8-fixed-wing-unmanned
 date: 2018-01-01
 year: 2018
-order: 84
+order: 85
 authors: 'Gryte, K., <b>Hann, R.</b>, Alam, M., Roháč, J., Johansen, T.A., Fossen, T. I.'
 venue: 'In 2018 International Conference on Unmanned Aircraft Systems (ICUAS), pp. 826-835. IEEE'
 doi: '10.1109/ICUAS.2018.8453370'

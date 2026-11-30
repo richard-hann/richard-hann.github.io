@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-uav-icing-icing-cases-for-validation-of-path-planning-method
 date: 2023-01-01
 year: 2023
-order: 41
+order: 42
 authors: 'Cheung, M., Johansen, T.A., <b>Hann, R.</b>'
 venue: 'SAE International Conference on Icing of Aircraft, Engines, and Structures'
 doi: '10.4271/2023-01-1379'

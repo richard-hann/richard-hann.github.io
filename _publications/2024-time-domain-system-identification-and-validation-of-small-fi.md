@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-time-domain-system-identification-and-validation-of-small-fi
 date: 2024-01-01
 year: 2024
-order: 26
+order: 27
 authors: 'Løw-Hansen, B., <b>Hann, R.</b>, Johansen, T.A, Deiler C.'
 venue: 'AIAA 2024-4653. AIAA Aviation Forum and Ascend'
 doi: '10.2514/6.2024-4653'

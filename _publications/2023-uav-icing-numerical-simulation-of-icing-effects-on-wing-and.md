@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-uav-icing-numerical-simulation-of-icing-effects-on-wing-and
 date: 2023-01-01
 year: 2023
-order: 42
+order: 43
 authors: 'Lindner, M., Wallisch, J., <b>Hann, R.</b>'
 venue: 'SAE International Conference on Icing of Aircraft, Engines, and Structures'
 doi: '10.4271/2023-01-1384'

@@ -1,10 +1,11 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Sat, 28 Nov 2026 14:12:01 GMT",
- "publications_title": "Publications (Total: 92 / Journal: 25 / Conference: 45 / Book chapters: 1 / Other: 21)",
- "presentations_title": "Presentations and Invited Talks (Total: 50 presentations)",
- "datasets_title": "Datasets (Total: 21 datasets)",
+ "last_modified": "Sun, 29 Nov 2026 18:43:29 GMT",
+ "publications_title": "Publications (Total: 93 / Journal: 26 / Conference: 45 / Book chapters: 1 / Other: 21)",
+ "presentations_title": "Presentations and Invited Talks (Total: 53 presentations)",
+ "datasets_title": "Datasets (Total: 22 datasets)",
  "datasets": [
+  "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. (2026). <a href=\"https://doi.org/10.18710/NNHVBP\">Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV</a>, Dataset. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/NNHVBP\">doi.org/10.18710/NNHVBP</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.13623723\">Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.22881363\">doi.org/10.5281/zenodo.22881363</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.17187542\">Scientific Applications of Unmanned Vehicles in Svalbard</a>, Dataset, Zenodo, Version 2. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.17187542\">doi.org/10.5281/zenodo.17187542</a></span>",
   "<b>Hann, R.</b>, Gajek, W., Pearce, D., &amp; Harcourt, W. (2025). <a href=\"https://doi.org/10.18710/ZAJLVT\">Drone-based glacier mapping of Borebreen in Svalbard, 2025,</a> Dataset, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/ZAJLVT\">doi.org/10.18710/ZAJLVT</a></span>",
@@ -28,6 +29,14 @@
   "<b>Hann, R.</b>, Wallisch, J. (2020). <a href=\"https://dataverse.no/dataset.xhtml?persistentId=doi:10.18710/L41IGQ\">UAV Specification Database</a>. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/L41IGQ\">doi.org/10.18710/L41IGQ</a></span>"
  ],
  "datasets_cards": [
+  {
+   "title": "Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV",
+   "url": "https://doi.org/10.18710/NNHVBP",
+   "meta": "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. · 2026 · <em>Dataset. DataverseNO, Version 1</em>",
+   "doi": "10.18710/NNHVBP",
+   "cite": "Løw-Hansen, B., Hann, R., Lindner, M.J. (2026). Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV, Dataset. DataverseNO, Version 1. doi.org/10.18710/NNHVBP",
+   "year": "2026"
+  },
   {
    "title": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026",
    "url": "https://doi.org/10.5281/zenodo.13623723",

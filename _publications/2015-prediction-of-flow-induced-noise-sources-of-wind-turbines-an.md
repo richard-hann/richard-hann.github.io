@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2015-prediction-of-flow-induced-noise-sources-of-wind-turbines-an
 date: 2015-01-01
 year: 2015
-order: 90
+order: 91
 authors: 'Lutz, T., Arnold, B., Bekiropoulos, D., Illg, J., Krämer, E., Wolf, A., <b>Hann, R.</b>, Kamruzzaman, M.'
 venue: 'International Journal of Aeroacoustics, 14(5-6), 675-714'
 doi: '10.1260/1475-472X.14.5-6.675'

@@ -5,7 +5,7 @@ category: theses
 permalink: /publication/2020-atmospheric-ice-accretions-aerodynamic-icing-penalties-and-i
 date: 2020-01-01
 year: 2020
-order: 77
+order: 78
 authors: '<b>Hann, R.</b>'
 venue: 'PhD Thesis NTNU2020:200, Norwegian University of Science and Technology'
 doi: ''

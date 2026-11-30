@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-uav-icing-a-performance-model-for-a-uav-propeller-in-icing-c
 date: 2022-01-01
 year: 2022
-order: 56
+order: 57
 authors: 'Müller, N., <b>Hann, R.</b>'
 venue: 'AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2022-3903'

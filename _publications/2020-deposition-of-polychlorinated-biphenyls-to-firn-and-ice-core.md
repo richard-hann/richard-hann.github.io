@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2020-deposition-of-polychlorinated-biphenyls-to-firn-and-ice-core
 date: 2020-01-01
 year: 2020
-order: 71
+order: 72
 authors: 'Hermanson, M.H., Isaksson E., <b>Hann, R.</b>, Teixeira C.F., Muir D.C.G.'
 venue: 'ACS Earth and Space Chemistry 4 (11), pp. 2096-2104'
 doi: '10.1021/acsearthspacechem.0c00227'

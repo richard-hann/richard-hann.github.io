@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2023-flow-structure-around-a-multicopter-drone-a-computational-fl
 date: 2023-01-01
 year: 2023
-order: 47
+order: 48
 authors: 'Ghirardelli, M., Kral, S.T., Müller, N.C., <b>Hann, R.</b>, Cheynet, E., Reuder, J.'
 venue: 'Drones, 7(7), 467'
 doi: '10.3390/drones7070467'
