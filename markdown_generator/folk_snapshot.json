@@ -1100,14 +1100,24 @@
     },
     {
      "y": "2026",
-     "t": "Hann, R., (2026). TBD. Keynote presentation, 3nd International UAV Icing Workshop, Vienna.",
-     "links": [],
+     "t": "Hann, R., (2026). UAV Icing: Unsolved, Not Unsolvable. Keynote presentation, 3nd International UAV Icing Workshop, Vienna.",
+     "links": [
+      [
+       "UAV Icing: Unsolved, Not Unsolvable",
+       "https://10.0.20.161/zenodo.24876248"
+      ]
+     ],
      "entry": true
     },
     {
      "y": "2026",
-     "t": "Hann, R., (2026). TBD. Technical presentation, 3nd International UAV Icing Workshop, Vienna.",
-     "links": [],
+     "t": "Hann, R., (2026). A Holistic Ice Protection System for UAVs. Technical presentation, 3nd International UAV Icing Workshop, Vienna.",
+     "links": [
+      [
+       "A Holistic Ice Protection System for UAVs",
+       "https://10.0.20.161/zenodo.24876248"
+      ]
+     ],
      "entry": true
     },
     {
@@ -2931,5 +2941,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Sun, 29 Nov 2026 18:43:29 GMT"
+ "lastModified": "Sat, 05 Dec 2026 22:08:33 GMT"
 }
