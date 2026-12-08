@@ -1,13 +1,14 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Sat, 05 Dec 2026 22:08:33 GMT",
- "publications_title": "Publications (Total: 93 / Journal: 26 / Conference: 45 / Book chapters: 1 / Other: 21)",
+ "last_modified": "Tue, 08 Dec 2026 11:44:19 GMT",
+ "publications_title": "Publications (Total: 95 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 21)",
  "presentations_title": "Presentations and Invited Talks (Total: 53 presentations)",
- "datasets_title": "Datasets (Total: 22 datasets)",
+ "datasets_title": "Datasets (Total: 23 datasets)",
  "datasets": [
   "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. (2026). <a href=\"https://doi.org/10.18710/NNHVBP\">Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV</a>, Dataset. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/NNHVBP\">doi.org/10.18710/NNHVBP</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.13623723\">Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.22881363\">doi.org/10.5281/zenodo.22881363</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.17187542\">Scientific Applications of Unmanned Vehicles in Svalbard</a>, Dataset, Zenodo, Version 2. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.17187542\">doi.org/10.5281/zenodo.17187542</a></span>",
+  "Wallisch, J., <b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.18710/OAY9A2\">Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”</a>, Dataset. DataverseNO, Version 2. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/OAY9A2\">doi.org/10.18710/OAY9A2</a></span>",
   "<b>Hann, R.</b>, Gajek, W., Pearce, D., &amp; Harcourt, W. (2025). <a href=\"https://doi.org/10.18710/ZAJLVT\">Drone-based glacier mapping of Borebreen in Svalbard, 2025,</a> Dataset, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/ZAJLVT\">doi.org/10.18710/ZAJLVT</a></span>",
   "<b>Hann, R.</b>, Lockhart, K. (2025). <a href=\"https://doi.org/10.18710/GA1FTV\">Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen</a>, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/GA1FTV\">doi.org/10.18710/GA1FTV</a></span>",
   "Harcourt, W., Pearce, D., Gajek, W., Lovell, H., Luckman, A., Benn, D., Kohler, J., Kääb, A., <b>Hann, R.</b> (2024). <a href=\"https://doi.org/10.5281/zenodo.14229560\">Svalbard Surge Database 2024</a>, Dataset, Zenodo. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.14229560\">doi.org/10.5281/zenodo.14229560</a></span>",
@@ -51,6 +52,14 @@
    "meta": "<b>Hann, R.</b> · 2026 · <em>Dataset, Zenodo, Version 2</em>",
    "doi": "10.5281/zenodo.17187542",
    "cite": "Hann, R. (2026). Scientific Applications of Unmanned Vehicles in Svalbard, Dataset, Zenodo, Version 2. doi.org/10.5281/zenodo.17187542",
+   "year": "2026"
+  },
+  {
+   "title": "Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”",
+   "url": "https://doi.org/10.18710/OAY9A2",
+   "meta": "Wallisch, J., <b>Hann, R.</b> · 2026 · <em>Dataset. DataverseNO, Version 2</em>",
+   "doi": "10.18710/OAY9A2",
+   "cite": "Wallisch, J., Hann, R. (2026). Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”, Dataset. DataverseNO, Version 2. doi.org/10.18710/OAY9A2",
    "year": "2026"
   },
   {
@@ -347,7 +356,7 @@
    ]
   },
   {
-   "title": "People – Master Students (Total: 27 students)",
+   "title": "People – Master Students (Total: 28 students)",
    "groups": [
     {
      "name": "Current",
@@ -386,6 +395,7 @@
       "Lukas Wurst, <a href=\"https://folk.ntnu.no/richahan/Publications/2023_Wurst_Thesis.pdf\">CFD icing simulations on a fixed-wing UAV engine inlet</a>, 2022/23, NTNU/Uni Stuttgart, main supervisor.",
       "Henidya Heramarwan, <a href=\"https://folk.ntnu.no/richahan/Publications/2023_Heramarwan_Thesis.pdf\">CFD Icing Simulations on Rotors for eVTOL Unmanned Aircraft</a>, 2022/23, NTNU/Uni Stuttgart, main supervisor.",
       "Stephan Van Reen, <a href=\"https://folk.ntnu.no/richahan/Publications/2022_van_Reen_Thesis.pdf\">CFD Simulation of the Air Flow Field around a Ship</a>, 2022, NTNU/UNIS/Aalto, main supervisor.",
+      "Sif Hognadottir, <a href=\"https://hdl.handle.net/11250/3043480\">Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions</a>, 2022, NTNU, co-supervisor.",
       "Bogdan Løw-Hansen, <a href=\"https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/2781079\">Electrothermal Ice-Shedding Detection for UAVs</a>, 2021, NTNU, supporting supervisor.",
       "Michael Cheung, <a href=\"https://folk.ntnu.no/richahan/Publications/2021_Cheung_Thesis.pdf\">An energy consumption model for UAVs in icing conditions</a>, 2021, NTNU, main supervisor.",
       "Kilian Meier, <a href=\"https://folk.ntnu.no/richahan/Publications/2021_Meier_Thesis.pdf\">Wind Estimation with multirotor UAVs</a>, master thesis, 2021, UNIS / École Polytechnique Fédérale de Lausanne, main supervisor.",
@@ -472,6 +482,14 @@
        "title": "CFD Simulation of the Air Flow Field around a Ship",
        "url": "https://folk.ntnu.no/richahan/Publications/2022_van_Reen_Thesis.pdf",
        "meta": "Stephan Van Reen · 2022, NTNU/UNIS/Aalto, main supervisor",
+       "doi": "",
+       "cite": "",
+       "year": ""
+      },
+      {
+       "title": "Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions",
+       "url": "https://hdl.handle.net/11250/3043480",
+       "meta": "Sif Hognadottir · 2022, NTNU, co-supervisor",
        "doi": "",
        "cite": "",
        "year": ""

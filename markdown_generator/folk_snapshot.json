@@ -12,7 +12,7 @@
  ],
  "sections": {
   "Publications": {
-   "title": "Publications (Total: 93 / Journal: 26 / Conference: 45 / Book chapters: 1 / Other: 21)",
+   "title": "Publications (Total: 95 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 21)",
    "items": [
     {
      "y": "2027",
@@ -158,6 +158,17 @@
      "entry": true
     },
     {
+     "y": "2026",
+     "t": "Wallisch, J., Hann, R. (2026). UAV Icing: Numerical Simulations of Electrothermal Wing De-Icing with Shedding Prediction. Journal of Aircraft, pp. 1–12. doi.org/10.2514/1.C039006",
+     "links": [
+      [
+       "UAV Icing: Numerical Simulations of Electrothermal Wing De-Icing with Shedding Prediction",
+       "http://folk.ntnu.no/richahan/Publications/2026_Wallisch_Numerical%20de-icing.pdf"
+      ]
+     ],
+     "entry": true
+    },
+    {
      "y": "2025",
      "t": "Lockhart, K., Sandino, J., Amarasingam, N., Hann, R., Bollard, B., Gonzalez, F. (2025). Unmanned Aerial Vehicles for Real-Time Vegetation Monitoring in Antarctica: A Review. Remote Sensing. 17(2), 304. doi.org/10.3390/rs17020304",
      "links": [
@@ -196,7 +207,18 @@
      "links": [
       [
        "Modeling and identification of a small fixed-wing UAV using estimated aerodynamic angles",
-       "https://doi.org/10.1017/jog.2025.30"
+       "https://doi.org/10.1007/s13272-025-00816-3"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "2025",
+     "t": "Wallace, S., Durrant, A., Harcourt, W., Hann, R., Leontidis, G. (2025). Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation. Proceedings of the 6th Northern Lights Deep Learning Conference (NLDL).",
+     "links": [
+      [
+       "Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation",
+       "https://openreview.net/pdf?id=CGkyjTXomz"
       ]
      ],
      "entry": true
@@ -229,7 +251,7 @@
      "links": [
       [
        "Requirements for UAV Operations in Cold Climates and Icing Conditions",
-       "https://www.ubiqaerospace.com/uav-requirements"
+       "https://cdn.sanity.io/files/76awyt0j/production/82a4064667cdfd2b0c40a65e3b76e4cd1200d1ef.pdf"
       ]
      ],
      "entry": true
@@ -350,18 +372,7 @@
      "links": [
       [
        "Aerospace Developments: Vol. 2",
-       "https://www.sae.org/publications/technical-papers/content/eprcompv302023/"
-      ]
-     ],
-     "entry": true
-    },
-    {
-     "y": "2024",
-     "t": "Wallace, S., Durrant, A., Harcourt, W., Hann, R., Leontidis, G. (2024). Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation. Proceedings of the 6th Northern Lights Deep Learning Conference (NLDL).",
-     "links": [
-      [
-       "Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation",
-       "https://openreview.net/pdf?id=CGkyjTXomz"
+       "https://www.sae.org/books/aerospace-developments-vol-2-eprcompv302023"
       ]
      ],
      "entry": true
@@ -394,7 +405,7 @@
      "links": [
       [
        "Icing Impact on UAS and AAM Operations in Selected US Metropolitan Areas",
-       "https://www.ubiqaerospace.com/_files/ugd/e4f50c_4e80048e633d4daab95a0c09a14f44e3.pdf?index=true"
+       "https://cdn.sanity.io/files/76awyt0j/production/5b5635fef4b90903c955ef4ba0250b9b0af17639.pdf"
       ]
      ],
      "entry": true
@@ -574,7 +585,7 @@
      "links": [
       [
        "CFD icing simulations on a fixed-wing UAV engine inlet",
-       "https://folk.ntnu.no/richahan/Publications/2023_Wurst_Thesis.pdf"
+       "https://doi.org/10.25967/610455"
       ]
      ],
      "entry": true
@@ -728,7 +739,7 @@
      "links": [
       [
        "UAV Atmospheric Icing Limitations: Climate Report for Norway and Surrounding Regions",
-       "https://www.ubiqaerospace.com/climate-report"
+       "https://cdn.sanity.io/files/76awyt0j/production/8b8b77c7c1aaf743eaff6b41c18b3cc0afd9e0cb.pdf"
       ]
      ],
      "entry": true
@@ -1018,7 +1029,7 @@
      "links": [
       [
        "Prediction of flow-induced noise sources of wind turbines and application examples",
-       "https://www.researchgate.net/publication/282979605_Prediction_of_flow-induced_noise_sources_of_wind_turbines_and_application_examples/link/58658bb108ae8fce490c2696/download"
+       "https://10.0.4.236/1475-472X.14.5-6.675"
       ]
      ],
      "entry": true
@@ -1474,7 +1485,7 @@
    "lastYear": "2012"
   },
   "Datasets": {
-   "title": "Datasets (Total: 22 datasets)",
+   "title": "Datasets (Total: 23 datasets)",
    "items": [
     {
      "y": "",
@@ -1505,6 +1516,17 @@
       [
        "Scientific Applications of Unmanned Vehicles in Svalbard",
        "https://doi.org/10.5281/zenodo.17187542"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Wallisch, J., Hann, R. (2026). Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”, Dataset. DataverseNO, Version 2. doi.org/10.18710/OAY9A2",
+     "links": [
+      [
+       "Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”",
+       "https://doi.org/10.18710/OAY9A2"
       ]
      ],
      "entry": true
@@ -1835,7 +1857,7 @@
     },
     {
      "y": "",
-     "t": "People – Master Students (Total: 27 students)",
+     "t": "People – Master Students (Total: 28 students)",
      "links": [],
      "entry": false
     },
@@ -1958,6 +1980,17 @@
       [
        "CFD Simulation of the Air Flow Field around a Ship",
        "https://folk.ntnu.no/richahan/Publications/2022_van_Reen_Thesis.pdf"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Sif Hognadottir, Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions, 2022, NTNU, co-supervisor.",
+     "links": [
+      [
+       "Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions",
+       "https://hdl.handle.net/11250/3043480"
       ]
      ],
      "entry": true
@@ -2941,5 +2974,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Sat, 05 Dec 2026 22:08:33 GMT"
+ "lastModified": "Tue, 08 Dec 2026 11:44:19 GMT"
 }

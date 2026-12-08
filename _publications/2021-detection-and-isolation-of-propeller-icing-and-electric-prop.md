@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2021-detection-and-isolation-of-propeller-icing-and-electric-prop
 date: 2021-01-01
 year: 2021
-order: 68
+order: 69
 authors: 'Haaland, O.M., Wenz, A.W., Gryte, K., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'In 2021 International Conference on Unmanned Aircraft Systems (ICUAS), pp. 377-386, IEEE'
 doi: '10.1109/ICUAS51884.2021.9476695'

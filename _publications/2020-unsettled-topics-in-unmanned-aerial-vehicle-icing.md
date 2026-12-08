@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2020-unsettled-topics-in-unmanned-aerial-vehicle-icing
 date: 2020-01-01
 year: 2020
-order: 71
+order: 72
 authors: '<b>Hann, R.</b>, Johansen, T.A.'
 venue: 'SAE International, SAE EDGE Research Report EPR2020008'
 doi: '10.4271/EPR2020008'

@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2019-stability-of-a-flying-wing-uav-in-icing-conditions
 date: 2019-01-01
 year: 2019
-order: 83
+order: 84
 authors: 'Winter, A., <b>Hann, R.</b>, Wenz, A., Gryte, K., Johansen, T.A.'
 venue: '8th European Conference for Aeronautics and Aerospace Sciences (EUCASS)'
 doi: '10.13009/EUCASS2019-906'

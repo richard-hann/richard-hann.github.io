@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2021-experimental-heat-loads-for-electrothermal-anti-icing-and-de
 date: 2021-01-01
 year: 2021
-order: 61
+order: 62
 authors: '<b>Hann, R.</b>, Enache, A., Nielsen, M.C., Stovner, B.N., van Beeck, J., Johansen, T.A., Borup, K.T.'
 venue: 'Aerospace, 8(3), 83'
 doi: '10.3390/aerospace8030083'

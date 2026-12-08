@@ -5,7 +5,7 @@ category: theses
 permalink: /publication/2012-thermische-untersuchung-der-eisbildung-und-des-anti-icings-a
 date: 2012-01-01
 year: 2012
-order: 94
+order: 95
 authors: '<b>Hann, R.</b>'
 venue: 'Studienarbeit/study thesis. University of Stuttgart'
 doi: ''

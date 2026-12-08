@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-uav-icing-experimental-investigation-and-numerical-cht-simul
 date: 2024-01-01
 year: 2024
-order: 18
+order: 20
 authors: 'Frey, M., Müller, N.C., Wallisch, J., <b>Hann, R.</b>'
 venue: 'AIAA SciTech Forum, AIAA 2024-0871'
 doi: '10.2514/6.2024-0871'

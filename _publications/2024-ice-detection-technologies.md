@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-ice-detection-technologies
 date: 2024-01-01
 year: 2024
-order: 20
+order: 22
 authors: 'Deiler, C., Veronesi, F., Raimondo, M., Mora, J., García, P., Frovel, M., Gagnon, B., Browne, T., <b>Hann, R.</b>'
 venue: 'STO Technical Report, AVT-299 Assessment of Anti-Icing and De-Icing Technologies for Air and Sea Vehicles'
 doi: ''

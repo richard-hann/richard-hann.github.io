@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-summary-from-the-1st-aiaa-ice-prediction-workshop
 date: 2022-01-01
 year: 2022
-order: 59
+order: 60
 authors: 'Laurendeau, É., Bourgault-Côté, S., Ozcer, I., <b>Hann, R.</b>, Radenac, E., Pueyo, A.'
 venue: 'AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2022-3398'

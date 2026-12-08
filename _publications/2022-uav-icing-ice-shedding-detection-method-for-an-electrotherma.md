@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-uav-icing-ice-shedding-detection-method-for-an-electrotherma
 date: 2022-01-01
 year: 2022
-order: 58
+order: 59
 authors: 'Løw-Hansen, B., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2022-3904'

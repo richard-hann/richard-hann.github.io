@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-uav-icing-comparison-of-simulated-3d-and-2d-ice-accretion-on
 date: 2024-01-01
 year: 2024
-order: 28
+order: 30
 authors: 'Lindner, M., <b>Hann, R.</b>'
 venue: 'AIAA 2024-4451. AIAA Aviation Forum and Ascend'
 doi: '10.2514/6.2024-4451'

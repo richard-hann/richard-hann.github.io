@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2018-uav-icing-comparison-of-lewice-and-fensap-ice-for-ice-accret
 date: 2018-01-01
 year: 2018
-order: 86
+order: 87
 authors: '<b>Hann, R.</b>'
 venue: 'AIAA 2018-2861. AIAA Atmospheric and Space Environments Conference'
 doi: '10.2514/6.2018-2861'

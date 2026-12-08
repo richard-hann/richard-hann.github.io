@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2023-practical-guidelines-for-scientific-application-of-uncrewed
 date: 2023-01-01
 year: 2023
-order: 37
+order: 38
 authors: '<b>Hann, R.</b>, Betlem, P., Deja, K., Ewertowski, M., Harm-Altstädter, B., Jonassen, M., Lampert, A., Laska, M., Sobota, I., Storvold, R., Tomczyk, A., Zagórski, P.'
 venue: 'SESS Report 2022, Svalbard Integrated Arctic Earth Observing System'
 doi: '10.5281/zenodo.7371141'

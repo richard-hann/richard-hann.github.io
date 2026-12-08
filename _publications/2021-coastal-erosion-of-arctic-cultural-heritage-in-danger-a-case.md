@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2021-coastal-erosion-of-arctic-cultural-heritage-in-danger-a-case
 date: 2021-01-01
 year: 2021
-order: 67
+order: 68
 authors: 'Nicu, I.C., Rubensdotter, L., Stalsberg, K., Nau, E.'
 venue: 'Water, 13(6), 784. (Hann, R. contribution: drone mapping)'
 doi: '10.3390/w13060784'
