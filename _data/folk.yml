@@ -1,12 +1,14 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Tue, 08 Dec 2026 11:44:19 GMT",
+ "last_modified": "Wed, 09 Dec 2026 14:22:29 GMT",
  "publications_title": "Publications (Total: 95 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 21)",
  "presentations_title": "Presentations and Invited Talks (Total: 53 presentations)",
- "datasets_title": "Datasets (Total: 23 datasets)",
+ "datasets_title": "Datasets (Total: 25 datasets)",
  "datasets": [
+  "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.24981527\">Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.24981527\">doi.org/10.5281/zenodo.24981527</a></span>",
   "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. (2026). <a href=\"https://doi.org/10.18710/NNHVBP\">Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV</a>, Dataset. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/NNHVBP\">doi.org/10.18710/NNHVBP</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.13623723\">Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.22881363\">doi.org/10.5281/zenodo.22881363</a></span>",
+  "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.25004611\">Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020</a>, Dataset. Zenodo, Version 1. doi.org/ 10.5281/zenodo.25004611",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.17187542\">Scientific Applications of Unmanned Vehicles in Svalbard</a>, Dataset, Zenodo, Version 2. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.17187542\">doi.org/10.5281/zenodo.17187542</a></span>",
   "Wallisch, J., <b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.18710/OAY9A2\">Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”</a>, Dataset. DataverseNO, Version 2. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/OAY9A2\">doi.org/10.18710/OAY9A2</a></span>",
   "<b>Hann, R.</b>, Gajek, W., Pearce, D., &amp; Harcourt, W. (2025). <a href=\"https://doi.org/10.18710/ZAJLVT\">Drone-based glacier mapping of Borebreen in Svalbard, 2025,</a> Dataset, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/ZAJLVT\">doi.org/10.18710/ZAJLVT</a></span>",
@@ -31,6 +33,14 @@
  ],
  "datasets_cards": [
   {
+   "title": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
+   "url": "https://doi.org/10.5281/zenodo.24981527",
+   "meta": "<b>Hann, R.</b> · 2026 · <em>Dataset. Zenodo, Version 1</em>",
+   "doi": "10.5281/zenodo.24981527",
+   "cite": "Hann, R. (2026). Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.24981527",
+   "year": "2026"
+  },
+  {
    "title": "Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV",
    "url": "https://doi.org/10.18710/NNHVBP",
    "meta": "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. · 2026 · <em>Dataset. DataverseNO, Version 1</em>",
@@ -44,6 +54,14 @@
    "meta": "<b>Hann, R.</b> · 2026 · <em>Dataset. Zenodo, Version 1</em>",
    "doi": "10.5281/zenodo.22881363",
    "cite": "Hann, R. (2026). Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.22881363",
+   "year": "2026"
+  },
+  {
+   "title": "Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020",
+   "url": "https://doi.org/10.5281/zenodo.25004611",
+   "meta": "<b>Hann, R.</b> · 2026 · <em>Dataset. Zenodo, Version 1. doi.org/ 10.5281/zenodo.25004611</em>",
+   "doi": "",
+   "cite": "Hann, R. (2026). Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020, Dataset. Zenodo, Version 1. doi.org/ 10.5281/zenodo.25004611",
    "year": "2026"
   },
   {
