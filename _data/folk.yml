@@ -1,9 +1,9 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Wed, 09 Dec 2026 14:22:29 GMT",
+ "last_modified": "Wed, 09 Dec 2026 20:33:46 GMT",
  "publications_title": "Publications (Total: 95 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 21)",
  "presentations_title": "Presentations and Invited Talks (Total: 53 presentations)",
- "datasets_title": "Datasets (Total: 25 datasets)",
+ "datasets_title": "Datasets (Total: 28 datasets)",
  "datasets": [
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.24981527\">Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.24981527\">doi.org/10.5281/zenodo.24981527</a></span>",
   "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. (2026). <a href=\"https://doi.org/10.18710/NNHVBP\">Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV</a>, Dataset. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/NNHVBP\">doi.org/10.18710/NNHVBP</a></span>",
@@ -20,6 +20,9 @@
   "<b>Hann, R.</b> (2024). <a href=\"https://doi.org/10.5281/zenodo.13623723\">Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.13623723\">doi.org/10.5281/zenodo.13623723</a></span>",
   "<b>Hann, R.</b>, Rhodes, N., Gajek, W., Pearce, D., Harcourt, W. (2024). <a href=\"https://doi.org/10.18710/B553MB\">Drone-based mapping of calving rates of Borebreen in Svalbard</a>, Svalbard, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/B553MB\">doi.org/10.18710/B553MB</a></span>",
   "<b>Hann, R.</b>, Rinne, E. (2024). <a href=\"https://doi.org/10.18710/L41RKZ\">Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard</a>, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/L41RKZ\">doi.org/10.18710/L41RKZ</a></span>",
+  "<b>Hann, R.</b>, Betlem, P., van Hazendonk, C., Svalbox Team (2024). <a href=\"https://doi.org/10.5281/zenodo.11348973\">Svalbox-DOM_2024-0015</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.11348973\">doi.org/10.5281/zenodo.11348973</a></span>",
+  "Betlem, P., <b>Hann, R.</b>, van Hazendonk, C., Svalbox Team (2024). <a href=\"https://doi.org/10.5281/zenodo.11349484\">Svalbox-DOM_2024-0016</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.11349484\">doi.org/10.5281/zenodo.11349484</a></span> <a href=\"https://zenodo.org/records/11349484?utm_source=chatgpt.com\">zenodo.org</a>",
+  "Betlem, P., <b>Hann, R.</b>, van Hazendonk, C., Svalbox Team (2024). <a href=\"https://doi.org/10.5281/zenodo.11350962\">Svalbox-DOM_2024-0017</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.11350962\">doi.org/10.5281/zenodo.11350962</a></span>",
   "<b>Hann, R.</b> (2023). <a href=\"https://doi.org/10.18710/KLISS5\">Drone-based mapping of crevassed glaciers in Svalbard</a>, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/KLISS5\">doi.org/10.18710/KLISS5</a></span>",
   "<b>Hann, R.</b> (2022). <a href=\"https://doi.org/10.18710/0NO42L\">Drone-based mapping of Gruvefjellet in Spring and Summer for cornice risk assessment</a>, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/0NO42L\">doi.org/10.18710/0NO42L</a></span>",
   "<b>Hann, R.</b>, Meier, K., Garreau, A. (2022). <a href=\"https://doi.org/10.18710/AFDYLS\">Validation data for wind speed and wind direction measurements with quadcopter drones</a>, DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/AFDYLS\">doi.org/10.18710/AFDYLS</a></span>",
@@ -150,6 +153,30 @@
    "meta": "<b>Hann, R.</b>, Rinne, E. · 2024 · <em>DataverseNO, Version 1</em>",
    "doi": "10.18710/L41RKZ",
    "cite": "Hann, R., Rinne, E. (2024). Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard, DataverseNO, Version 1. doi.org/10.18710/L41RKZ",
+   "year": "2024"
+  },
+  {
+   "title": "Svalbox-DOM_2024-0015",
+   "url": "https://doi.org/10.5281/zenodo.11348973",
+   "meta": "<b>Hann, R.</b>, Betlem, P., van Hazendonk, C., Svalbox Team · 2024 · <em>Dataset. Zenodo, Version 1</em>",
+   "doi": "10.5281/zenodo.11348973",
+   "cite": "Hann, R., Betlem, P., van Hazendonk, C., Svalbox Team (2024). Svalbox-DOM_2024-0015, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.11348973",
+   "year": "2024"
+  },
+  {
+   "title": "Svalbox-DOM_2024-0016",
+   "url": "https://doi.org/10.5281/zenodo.11349484",
+   "meta": "Betlem, P., <b>Hann, R.</b>, van Hazendonk, C., Svalbox Team · 2024 · <em>Dataset. Zenodo, Version 1. zenodo.org</em>",
+   "doi": "10.5281/zenodo.11349484",
+   "cite": "Betlem, P., Hann, R., van Hazendonk, C., Svalbox Team (2024). Svalbox-DOM_2024-0016, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.11349484 zenodo.org",
+   "year": "2024"
+  },
+  {
+   "title": "Svalbox-DOM_2024-0017",
+   "url": "https://doi.org/10.5281/zenodo.11350962",
+   "meta": "Betlem, P., <b>Hann, R.</b>, van Hazendonk, C., Svalbox Team · 2024 · <em>Dataset. Zenodo, Version 1</em>",
+   "doi": "10.5281/zenodo.11350962",
+   "cite": "Betlem, P., Hann, R., van Hazendonk, C., Svalbox Team (2024). Svalbox-DOM_2024-0017, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.11350962",
    "year": "2024"
   },
   {
