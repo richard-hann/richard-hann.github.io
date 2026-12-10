@@ -10,4 +10,19 @@ author_profile: true
 <h2 class="pubs-year">Panoramas &amp; 3D models</h2>
 {% include cards.html items=site.data.drone_mapping.media %}
 
-{% include cards.html items=site.data.drone_mapping.sites by_year=true %}
+<h2 class="pubs-year">Mapped sites</h2>
+<div class="drone-wrap">
+<table class="drone-table">
+  <thead><tr><th>Year</th><th>Site</th><th>Date(s)</th><th>Dataset</th></tr></thead>
+  <tbody>
+  {% for r in site.data.drone_mapping.rows %}
+  <tr{% if r.first %} class="yr-start"{% endif %}>
+    <td class="yr">{% if r.first %}{{ r.year }}{% endif %}</td>
+    <td class="site">{{ r.site }}</td>
+    <td class="dates">{{ r.dates }}</td>
+    <td><a href="https://doi.org/{{ r.doi }}">{{ r.dataset }}</a></td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>

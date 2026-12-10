@@ -178,3 +178,27 @@ p.folk-sub { font-size: 0.75em; font-style: italic; margin: 0.4em 0 0.25em 0; co
     font-weight: bold;
   }
 }
+
+/* ---- Drone-mapping overview table ---- */
+.drone-wrap { overflow-x: auto; }
+table.drone-table {
+  display: table;
+  width: 100%;
+  border: 0;
+  border-collapse: collapse;
+  font-size: 0.72em;
+  line-height: 1.35;
+  th, td { border: 0; background: none; padding: 0.25em 0.8em 0.25em 0; vertical-align: top; text-align: left; }
+  thead th {
+    font-weight: bold;
+    border-bottom: 1px solid var(--global-border-color);
+    color: var(--global-text-color-light);
+  }
+  tr.yr-start td { border-top: 1px solid var(--global-border-color); }
+  tbody tr:first-child td { border-top: 0; }
+  td.yr { font-weight: bold; width: 3.2em; }
+  td.site { font-weight: bold; }
+  td.dates { white-space: nowrap; color: var(--global-text-color-light); }
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}

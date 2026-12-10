@@ -12,265 +12,302 @@
    "meta": "Interactive 3D models · Sketchfab"
   }
  ],
- "sites": [
+ "rows": [
   {
-   "title": "Nordenskiöldbreen",
-   "url": "https://doi.org/10.5281/zenodo.22881362",
-   "meta": "07.09.2026 · Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026",
-   "doi": "10.5281/zenodo.22881362",
-   "year": "2026"
+   "year": "2026",
+   "first": true,
+   "site": "Nordenskiöldbreen",
+   "dates": "07.09.2026",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026",
+   "doi": "10.5281/zenodo.22881362"
   },
   {
-   "title": "Tunabreen",
-   "url": "https://doi.org/10.5281/zenodo.22881362",
-   "meta": "06.09.2026 · Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026",
-   "doi": "10.5281/zenodo.22881362",
-   "year": "2026"
+   "year": "2026",
+   "first": false,
+   "site": "Tunabreen",
+   "dates": "06.09.2026",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026",
+   "doi": "10.5281/zenodo.22881362"
   },
   {
-   "title": "Bråsvellbreen (Austfonna)",
-   "url": "https://doi.org/10.5281/zenodo.24981528",
-   "meta": "08.08.2026 · Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
-   "doi": "10.5281/zenodo.24981528",
-   "year": "2026"
+   "year": "2026",
+   "first": false,
+   "site": "Bråsvellbreen (Austfonna)",
+   "dates": "08.08.2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "doi": "10.5281/zenodo.24981528"
   },
   {
-   "title": "Hochstetterbreen (listed as Moltkebreen)",
-   "url": "https://doi.org/10.5281/zenodo.24981528",
-   "meta": "07.08.2026 · Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
-   "doi": "10.5281/zenodo.24981528",
-   "year": "2026"
+   "year": "2026",
+   "first": false,
+   "site": "Hochstetterbreen (listed as Moltkebreen)",
+   "dates": "07.08.2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "doi": "10.5281/zenodo.24981528"
   },
   {
-   "title": "Negribreen",
-   "url": "https://doi.org/10.5281/zenodo.24981528",
-   "meta": "07.08.2026 · Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
-   "doi": "10.5281/zenodo.24981528",
-   "year": "2026"
+   "year": "2026",
+   "first": false,
+   "site": "Negribreen",
+   "dates": "07.08.2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "doi": "10.5281/zenodo.24981528"
   },
   {
-   "title": "Hornbreen",
-   "url": "https://doi.org/10.5281/zenodo.24981528",
-   "meta": "05.08.2026 · Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
-   "doi": "10.5281/zenodo.24981528",
-   "year": "2026"
+   "year": "2026",
+   "first": false,
+   "site": "Hornbreen",
+   "dates": "05.08.2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "doi": "10.5281/zenodo.24981528"
   },
   {
-   "title": "Borebreen",
-   "url": "https://doi.org/10.18710/ZAJLVT",
-   "meta": "08.09.2025 · Drone-based glacier mapping of Borebreen in Svalbard, 2025",
-   "doi": "10.18710/ZAJLVT",
-   "year": "2025"
+   "year": "2025",
+   "first": true,
+   "site": "Borebreen",
+   "dates": "08.09.2025",
+   "dataset": "Drone-based glacier mapping of Borebreen in Svalbard, 2025",
+   "doi": "10.18710/ZAJLVT"
   },
   {
-   "title": "Fridtjovbreen",
-   "url": "https://doi.org/10.18710/GA1FTV",
-   "meta": "29.03.2025–02.04.2025 · Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
-   "doi": "10.18710/GA1FTV",
-   "year": "2025"
+   "year": "2025",
+   "first": false,
+   "site": "Fridtjovbreen",
+   "dates": "29.03.2025–02.04.2025",
+   "dataset": "Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
+   "doi": "10.18710/GA1FTV"
   },
   {
-   "title": "Vallåkrabreen (Rindersbukta)",
-   "url": "https://doi.org/10.18710/GA1FTV",
-   "meta": "29.03.2025–02.04.2025 · Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
-   "doi": "10.18710/GA1FTV",
-   "year": "2025"
+   "year": "2025",
+   "first": false,
+   "site": "Vallåkrabreen (Rindersbukta)",
+   "dates": "29.03.2025–02.04.2025",
+   "dataset": "Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
+   "doi": "10.18710/GA1FTV"
   },
   {
-   "title": "Paulabreen and Scheelebreen (Rindersbukta)",
-   "url": "https://doi.org/10.18710/GA1FTV",
-   "meta": "29.03.2025–02.04.2025 · Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
-   "doi": "10.18710/GA1FTV",
-   "year": "2025"
+   "year": "2025",
+   "first": false,
+   "site": "Paulabreen and Scheelebreen (Rindersbukta)",
+   "dates": "29.03.2025–02.04.2025",
+   "dataset": "Drone-based glacier mapping of Fridtjovbreen, Vallakrabreen, Paulabreen, and Scheelebreen",
+   "doi": "10.18710/GA1FTV"
   },
   {
-   "title": "Borebreen",
-   "url": "https://doi.org/10.5281/zenodo.13837315",
-   "meta": "24.09.2024 · Drone-based glacier mapping of Borebreen in Svalbard, 2024",
-   "doi": "10.5281/zenodo.13837315",
-   "year": "2024"
+   "year": "2024",
+   "first": true,
+   "site": "Borebreen",
+   "dates": "24.09.2024",
+   "dataset": "Drone-based glacier mapping of Borebreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13837315"
   },
   {
-   "title": "Tunabreen",
-   "url": "https://doi.org/10.5281/zenodo.13623723",
-   "meta": "04.09.2024 · Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
-   "doi": "10.5281/zenodo.13623723",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Tunabreen",
+   "dates": "04.09.2024",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13623723"
   },
   {
-   "title": "Mittag-Lefflerbreen front, Wijdefjorden",
-   "url": "https://doi.org/10.5281/zenodo.11348973",
-   "meta": "03.05.2024 · Svalbox-DOM_2024-0015",
-   "doi": "10.5281/zenodo.11348973",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Mittag-Lefflerbreen front, Wijdefjorden",
+   "dates": "03.05.2024",
+   "dataset": "Svalbox-DOM_2024-0015",
+   "doi": "10.5281/zenodo.11348973"
   },
   {
-   "title": "Mittag-Lefflerbreen near Trikolorfjellet",
-   "url": "https://doi.org/10.5281/zenodo.11350961",
-   "meta": "03.05.2024 · Svalbox-DOM_2024-0017",
-   "doi": "10.5281/zenodo.11350961",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Mittag-Lefflerbreen near Trikolorfjellet",
+   "dates": "03.05.2024",
+   "dataset": "Svalbox-DOM_2024-0017",
+   "doi": "10.5281/zenodo.11350961"
   },
   {
-   "title": "Stubendorffbreen front, Snaddbukta",
-   "url": "https://doi.org/10.5281/zenodo.11349483",
-   "meta": "02.05.2024 · Svalbox-DOM_2024-0016",
-   "doi": "10.5281/zenodo.11349483",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Stubendorffbreen front, Snaddbukta",
+   "dates": "02.05.2024",
+   "dataset": "Svalbox-DOM_2024-0016",
+   "doi": "10.5281/zenodo.11349483"
   },
   {
-   "title": "Nordenskiöldbreen",
-   "url": "https://doi.org/10.5281/zenodo.13623723",
-   "meta": "29.04.2024 · Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
-   "doi": "10.5281/zenodo.13623723",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Nordenskiöldbreen",
+   "dates": "29.04.2024",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13623723"
   },
   {
-   "title": "Vallåkrabreen (Rindersbukta)",
-   "url": "https://doi.org/10.18710/IBBSGD",
-   "meta": "10.03.2024 · Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
-   "doi": "10.18710/IBBSGD",
-   "year": "2024"
+   "year": "2024",
+   "first": false,
+   "site": "Vallåkrabreen (Rindersbukta)",
+   "dates": "10.03.2024",
+   "dataset": "Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
+   "doi": "10.18710/IBBSGD"
   },
   {
-   "title": "Larsbreen",
-   "url": "https://doi.org/10.18710/L41RKZ",
-   "meta": "27.10.2023 · Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
-   "doi": "10.18710/L41RKZ",
-   "year": "2023"
+   "year": "2023",
+   "first": true,
+   "site": "Larsbreen",
+   "dates": "27.10.2023",
+   "dataset": "Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
+   "doi": "10.18710/L41RKZ"
   },
   {
-   "title": "Longyearbreen",
-   "url": "https://doi.org/10.18710/L41RKZ",
-   "meta": "23.10.2023 · Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
-   "doi": "10.18710/L41RKZ",
-   "year": "2023"
+   "year": "2023",
+   "first": false,
+   "site": "Longyearbreen",
+   "dates": "23.10.2023",
+   "dataset": "Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
+   "doi": "10.18710/L41RKZ"
   },
   {
-   "title": "Borebreen",
-   "url": "https://doi.org/10.18710/B553MB",
-   "meta": "01.08.2023–12.08.2023 · Drone-based mapping of calving rates of Borebreen in Svalbard",
-   "doi": "10.18710/B553MB",
-   "year": "2023"
+   "year": "2023",
+   "first": false,
+   "site": "Borebreen",
+   "dates": "01.08.2023–12.08.2023",
+   "dataset": "Drone-based mapping of calving rates of Borebreen in Svalbard",
+   "doi": "10.18710/B553MB"
   },
   {
-   "title": "Scheelebreen and Vallåkrabreen (Rindersbukta)",
-   "url": "https://doi.org/10.18710/IBBSGD",
-   "meta": "23.03.2023–24.03.2023 · Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
-   "doi": "10.18710/IBBSGD",
-   "year": "2023"
+   "year": "2023",
+   "first": false,
+   "site": "Scheelebreen and Vallåkrabreen (Rindersbukta)",
+   "dates": "23.03.2023–24.03.2023",
+   "dataset": "Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
+   "doi": "10.18710/IBBSGD"
   },
   {
-   "title": "Tellbreen",
-   "url": "https://doi.org/10.18710/L41RKZ",
-   "meta": "06.09.2022 · Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
-   "doi": "10.18710/L41RKZ",
-   "year": "2022"
+   "year": "2022",
+   "first": true,
+   "site": "Tellbreen",
+   "dates": "06.09.2022",
+   "dataset": "Drone-based mapping of Larsbreen, Longyearbreen, and Tellbreen in Svalbard",
+   "doi": "10.18710/L41RKZ"
   },
   {
-   "title": "Scheelebreen, Vallåkrabreen and Paulabreen (Rindersbukta)",
-   "url": "https://doi.org/10.18710/IBBSGD",
-   "meta": "19.04.2022–23.04.2022 · Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
-   "doi": "10.18710/IBBSGD",
-   "year": "2022"
+   "year": "2022",
+   "first": false,
+   "site": "Scheelebreen, Vallåkrabreen and Paulabreen (Rindersbukta)",
+   "dates": "19.04.2022–23.04.2022",
+   "dataset": "Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
+   "doi": "10.18710/IBBSGD"
   },
   {
-   "title": "Gruvefjellet",
-   "url": "https://doi.org/10.18710/0NO42L",
-   "meta": "spring and summer 2022 · Drone-based mapping of Gruvefjellet in Spring and Summer for cornice risk assessment",
-   "doi": "10.18710/0NO42L",
-   "year": "2022"
+   "year": "2022",
+   "first": false,
+   "site": "Gruvefjellet",
+   "dates": "spring and summer 2022",
+   "dataset": "Drone-based mapping of Gruvefjellet in Spring and Summer for cornice risk assessment",
+   "doi": "10.18710/0NO42L"
   },
   {
-   "title": "Sassendalen",
-   "url": "https://doi.org/10.18710/KHQKWH",
-   "meta": "mid-July 2021 · Drone-based mapping of Sassendalen for reindeer counting in Svalbard",
-   "doi": "10.18710/KHQKWH",
-   "year": "2021"
+   "year": "2021",
+   "first": true,
+   "site": "Sassendalen",
+   "dates": "mid-July 2021",
+   "dataset": "Drone-based mapping of Sassendalen for reindeer counting in Svalbard",
+   "doi": "10.18710/KHQKWH"
   },
   {
-   "title": "Endalen alluvial fan (Adventdalen)",
-   "url": "https://doi.org/10.18710/AED5GT",
-   "meta": "2021 · Drone-based mapping of the Endalen alluvial fan in Svalbard",
-   "doi": "10.18710/AED5GT",
-   "year": "2021"
+   "year": "2021",
+   "first": false,
+   "site": "Endalen alluvial fan (Adventdalen)",
+   "dates": "2021",
+   "dataset": "Drone-based mapping of the Endalen alluvial fan in Svalbard",
+   "doi": "10.18710/AED5GT"
   },
   {
-   "title": "Hiorthhamn (processed products)",
-   "url": "https://doi.org/10.5281/zenodo.25004611",
-   "meta": "29.08.2020 · Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020",
-   "doi": "10.5281/zenodo.25004611",
-   "year": "2020"
+   "year": "2020",
+   "first": true,
+   "site": "Hiorthhamn (processed products)",
+   "dates": "29.08.2020",
+   "dataset": "Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020",
+   "doi": "10.5281/zenodo.25004611"
   },
   {
-   "title": "Hiorthhamn (raw images)",
-   "url": "https://doi.org/10.5281/zenodo.21305704",
-   "meta": "29.08.2020 · Drone based mapping of Hiorthamn",
-   "doi": "10.5281/zenodo.21305704",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Hiorthhamn (raw images)",
+   "dates": "29.08.2020",
+   "dataset": "Drone based mapping of Hiorthamn",
+   "doi": "10.5281/zenodo.21305704"
   },
   {
-   "title": "Tunabreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "06.08.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Tunabreen",
+   "dates": "06.08.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Wahlenbergbreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "05.08.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Wahlenbergbreen",
+   "dates": "05.08.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Nordenskiöldbreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "21.07.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Nordenskiöldbreen",
+   "dates": "21.07.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Fridtjovbreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "07.05.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Fridtjovbreen",
+   "dates": "07.05.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Königsbergbreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "04.05.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Königsbergbreen",
+   "dates": "04.05.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Tunabreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "28.04.2020 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Tunabreen",
+   "dates": "28.04.2020",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Lagoon Pingo (Adventdalen)",
-   "url": "https://doi.org/10.18710/IMPEG8",
-   "meta": "May 2020 · Drone-based mapping of the Lagoon Pingo in Svalbard",
-   "doi": "10.18710/IMPEG8",
-   "year": "2020"
+   "year": "2020",
+   "first": false,
+   "site": "Lagoon Pingo (Adventdalen)",
+   "dates": "May 2020",
+   "dataset": "Drone-based mapping of the Lagoon Pingo in Svalbard",
+   "doi": "10.18710/IMPEG8"
   },
   {
-   "title": "Nordenskiöldbreen",
-   "url": "https://doi.org/10.18710/KLISS5",
-   "meta": "19.08.2019–22.08.2019 · Drone-based mapping of crevassed glaciers in Svalbard",
-   "doi": "10.18710/KLISS5",
-   "year": "2019"
+   "year": "2019",
+   "first": true,
+   "site": "Nordenskiöldbreen",
+   "dates": "19.08.2019–22.08.2019",
+   "dataset": "Drone-based mapping of crevassed glaciers in Svalbard",
+   "doi": "10.18710/KLISS5"
   },
   {
-   "title": "Endalen alluvial fan (Adventdalen)",
-   "url": "https://doi.org/10.18710/AED5GT",
-   "meta": "2019 · Drone-based mapping of the Endalen alluvial fan in Svalbard",
-   "doi": "10.18710/AED5GT",
-   "year": "2019"
+   "year": "2019",
+   "first": false,
+   "site": "Endalen alluvial fan (Adventdalen)",
+   "dates": "2019",
+   "dataset": "Drone-based mapping of the Endalen alluvial fan in Svalbard",
+   "doi": "10.18710/AED5GT"
   }
  ]
 }
