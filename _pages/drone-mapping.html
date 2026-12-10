@@ -1,0 +1,13 @@
+---
+layout: archive
+title: "Drone Mapping"
+permalink: /datasets/drone-mapping/
+author_profile: true
+---
+{% include datasets-subnav.html active="drone" %}
+<p class="pub-summary">{{ site.data.drone_mapping.summary }}</p>
+
+<h2 class="pubs-year">Panoramas &amp; 3D models</h2>
+{% include cards.html items=site.data.drone_mapping.media %}
+
+{% include cards.html items=site.data.drone_mapping.sites by_year=true %}

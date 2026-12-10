@@ -166,3 +166,15 @@ details.pub-cite {
 .pubs-note { font-size: 0.7em; font-weight: normal; color: var(--global-text-color-light); }
 p.folk-sub { font-size: 0.75em; font-style: italic; margin: 0.4em 0 0.25em 0; color: var(--global-text-color-light); }
 .pubs + .pubs-year, .pubs + p.folk-sub { margin-top: 0.8em; }
+
+/* ---- Sub-navigation (Datasets / Drone mapping) ---- */
+.subnav {
+  font-size: 0.75em;
+  margin: 0 0 0.8em 0;
+  > a { margin-right: 0.4em; }
+  > a.active {
+    border-color: var(--global-base-color);
+    color: var(--global-base-color);
+    font-weight: bold;
+  }
+}

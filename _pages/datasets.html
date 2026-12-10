@@ -4,6 +4,7 @@ title: "Datasets"
 permalink: /datasets/
 author_profile: true
 ---
+{% include datasets-subnav.html active="all" %}
 
 {% assign t = site.data.folk.datasets_title | split: "(" | last | split: ")" | first %}
 <p class="pub-summary">{{ t }}</p>
