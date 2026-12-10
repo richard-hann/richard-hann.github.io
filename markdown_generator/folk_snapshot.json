@@ -12,7 +12,7 @@
  ],
  "sections": {
   "Publications": {
-   "title": "Publications (Total: 92 / Journal: 25 / Conference: 45 / Book chapters: 1 / Other: 21)",
+   "title": "Publications (Total: 95 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 21)",
    "items": [
     {
      "y": "2027",
@@ -93,7 +93,7 @@
     },
     {
      "y": "2026",
-     "t": "Müller, N.C., Villeneuve, E., Hann, R. (2026). UAV Icing: Comparison of 2D and 3D Numerical Tools for the Predictions of the Ice Accretion on UAV Propellers. AIAA 2026-4284. AIAA AVIATION 2026 Forum. doi.org/10.2514/6.2026-4284",
+     "t": "Müller, N.C., Hann, R. (2026). UAV Icing: Comparison of 2D and 3D Numerical Tools for the Predictions of the Ice Accretion on UAV Propellers. AIAA 2026-4284. AIAA AVIATION 2026 Forum. doi.org/10.2514/6.2026-4284",
      "links": [
       [
        "UAV Icing: Comparison of 2D and 3D Numerical Tools for the Predictions of the Ice Accretion on UAV Propellers",
@@ -147,6 +147,28 @@
      "entry": true
     },
     {
+     "y": "2026",
+     "t": "Løw-Hansen, B., Lindner, M., Johansen, T.A., Hann, R., Deiler, C. (2026). UAV icing: system identification of leading-edge rime-ice effects on a small fixed-wing drone. The Aeronautical Journal, First View, pp. 1–31. doi.org/10.1017/aer.2026.10234.",
+     "links": [
+      [
+       "UAV icing: system identification of leading-edge rime-ice effects on a small fixed-wing drone",
+       "https://doi.org/10.1017/aer.2026.10234"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "2026",
+     "t": "Wallisch, J., Hann, R. (2026). UAV Icing: Numerical Simulations of Electrothermal Wing De-Icing with Shedding Prediction. Journal of Aircraft, pp. 1–12. doi.org/10.2514/1.C039006",
+     "links": [
+      [
+       "UAV Icing: Numerical Simulations of Electrothermal Wing De-Icing with Shedding Prediction",
+       "http://folk.ntnu.no/richahan/Publications/2026_Wallisch_Numerical%20de-icing.pdf"
+      ]
+     ],
+     "entry": true
+    },
+    {
      "y": "2025",
      "t": "Lockhart, K., Sandino, J., Amarasingam, N., Hann, R., Bollard, B., Gonzalez, F. (2025). Unmanned Aerial Vehicles for Real-Time Vegetation Monitoring in Antarctica: A Review. Remote Sensing. 17(2), 304. doi.org/10.3390/rs17020304",
      "links": [
@@ -185,7 +207,18 @@
      "links": [
       [
        "Modeling and identification of a small fixed-wing UAV using estimated aerodynamic angles",
-       "https://doi.org/10.1017/jog.2025.30"
+       "https://doi.org/10.1007/s13272-025-00816-3"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "2025",
+     "t": "Wallace, S., Durrant, A., Harcourt, W., Hann, R., Leontidis, G. (2025). Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation. Proceedings of the 6th Northern Lights Deep Learning Conference (NLDL).",
+     "links": [
+      [
+       "Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation",
+       "https://openreview.net/pdf?id=CGkyjTXomz"
       ]
      ],
      "entry": true
@@ -218,7 +251,7 @@
      "links": [
       [
        "Requirements for UAV Operations in Cold Climates and Icing Conditions",
-       "https://www.ubiqaerospace.com/uav-requirements"
+       "https://cdn.sanity.io/files/76awyt0j/production/82a4064667cdfd2b0c40a65e3b76e4cd1200d1ef.pdf"
       ]
      ],
      "entry": true
@@ -339,18 +372,7 @@
      "links": [
       [
        "Aerospace Developments: Vol. 2",
-       "https://www.sae.org/publications/technical-papers/content/eprcompv302023/"
-      ]
-     ],
-     "entry": true
-    },
-    {
-     "y": "2024",
-     "t": "Wallace, S., Durrant, A., Harcourt, W., Hann, R., Leontidis, G. (2024). Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation. Proceedings of the 6th Northern Lights Deep Learning Conference (NLDL).",
-     "links": [
-      [
-       "Exploring Segment Anything Foundation Models for Out of Domain Crevasse Drone Image Segmentation",
-       "https://openreview.net/pdf?id=CGkyjTXomz"
+       "https://www.sae.org/books/aerospace-developments-vol-2-eprcompv302023"
       ]
      ],
      "entry": true
@@ -383,7 +405,7 @@
      "links": [
       [
        "Icing Impact on UAS and AAM Operations in Selected US Metropolitan Areas",
-       "https://www.ubiqaerospace.com/_files/ugd/e4f50c_4e80048e633d4daab95a0c09a14f44e3.pdf?index=true"
+       "https://cdn.sanity.io/files/76awyt0j/production/5b5635fef4b90903c955ef4ba0250b9b0af17639.pdf"
       ]
      ],
      "entry": true
@@ -563,7 +585,7 @@
      "links": [
       [
        "CFD icing simulations on a fixed-wing UAV engine inlet",
-       "https://folk.ntnu.no/richahan/Publications/2023_Wurst_Thesis.pdf"
+       "https://doi.org/10.25967/610455"
       ]
      ],
      "entry": true
@@ -717,7 +739,7 @@
      "links": [
       [
        "UAV Atmospheric Icing Limitations: Climate Report for Norway and Surrounding Regions",
-       "https://www.ubiqaerospace.com/climate-report"
+       "https://cdn.sanity.io/files/76awyt0j/production/8b8b77c7c1aaf743eaff6b41c18b3cc0afd9e0cb.pdf"
       ]
      ],
      "entry": true
@@ -1007,7 +1029,7 @@
      "links": [
       [
        "Prediction of flow-induced noise sources of wind turbines and application examples",
-       "https://www.researchgate.net/publication/282979605_Prediction_of_flow-induced_noise_sources_of_wind_turbines_and_application_examples/link/58658bb108ae8fce490c2696/download"
+       "https://10.0.4.236/1475-472X.14.5-6.675"
       ]
      ],
      "entry": true
@@ -1049,11 +1071,17 @@
    "lastYear": "2012"
   },
   "Presentations": {
-   "title": "Presentations and Invited Talks (Total: 49 presentations)",
+   "title": "Presentations and Invited Talks (Total: 53 presentations)",
    "items": [
     {
+     "y": "2027",
+     "t": "Hann, R. (2027). Enabling Arctic Drone Observations: Icing Risks, Mitigation, and Future Needs. Keynote speaker, Arctic Frontiers, Tromsø.",
+     "links": [],
+     "entry": true
+    },
+    {
      "y": "2026",
-     "t": "Hann, R. (2026). SESS Report Release: Third update to Scientific Applications of Unmanned Vehicles in Svalbard. SIOS Polar Night Week, Online.",
+     "t": "Hann, R. (2026). SESS Report Release: Third update to Scientific Applications of Unmanned Vehicles in Svalbard. SIOS Polar Night Week, online.",
      "links": [],
      "entry": true
     },
@@ -1082,6 +1110,28 @@
      "entry": true
     },
     {
+     "y": "2026",
+     "t": "Hann, R., (2026). UAV Icing: Unsolved, Not Unsolvable. Keynote presentation, 3nd International UAV Icing Workshop, Vienna.",
+     "links": [
+      [
+       "UAV Icing: Unsolved, Not Unsolvable",
+       "https://10.0.20.161/zenodo.24876248"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "2026",
+     "t": "Hann, R., (2026). A Holistic Ice Protection System for UAVs. Technical presentation, 3nd International UAV Icing Workshop, Vienna.",
+     "links": [
+      [
+       "A Holistic Ice Protection System for UAVs",
+       "https://10.0.20.161/zenodo.24876248"
+      ]
+     ],
+     "entry": true
+    },
+    {
      "y": "2025",
      "t": "Hann, R. (2025). The icing barrier – challenges and solutions for in-flight icing on UAVs. Invited speaker, Defense Leaders - Navy Tech, Helsinki.",
      "links": [],
@@ -1089,7 +1139,7 @@
     },
     {
      "y": "2025",
-     "t": "Hann, R. (2025). Arctic Drone Applications for FAIR Data Management. NTNU Research Data Infrastructure Day, invited speaker, Trondheim.",
+     "t": "Hann, R. (2025). Arctic Drone Applications for FAIR Data Management. Invited speaker, NTNU Research Data Infrastructure Day, Trondheim.",
      "links": [],
      "entry": true
     },
@@ -1107,7 +1157,7 @@
     },
     {
      "y": "2025",
-     "t": "Hann, R. (2025). Drones in the Arctic – cold climate challenges for UAVs. Invited Speaker. Cold Weather Operations Conference (CWOC), Hamar.",
+     "t": "Hann, R. (2025). Drones in the Arctic – cold climate challenges for UAVs. Invited speaker, Cold Weather Operations Conference (CWOC), Hamar.",
      "links": [],
      "entry": true
     },
@@ -1125,13 +1175,13 @@
     },
     {
      "y": "2024",
-     "t": "Hann, R. (2024). The icing barrier for clean aviation. NTNU and Rolls Royce Clean Aviation Evening, Trondheim.",
+     "t": "Hann, R. (2024). The icing barrier for clean aviation. NTNU and Rolls-Royce Clean Aviation Evening, Trondheim.",
      "links": [],
      "entry": true
     },
     {
      "y": "2024",
-     "t": "Hermanson, M.H., Isaksson, E, Hann, R., Gabrielsen, G.W. (2024). Frozen Pollutants: Organic Contaminants in Svalbard Snow & Ice. Arctic Frontiers Conference 2024, Tromsø.",
+     "t": "Hermanson, M.H., Isaksson, E., Hann, R., Gabrielsen, G.W. (2024). Frozen Pollutants: Organic Contaminants in Svalbard Snow & Ice. Arctic Frontiers Conference 2024, Tromsø.",
      "links": [],
      "entry": true
     },
@@ -1148,7 +1198,7 @@
     },
     {
      "y": "2024",
-     "t": "Harcourt, W.D, Gajek, W., Pearce, D., Hann, R., Luckman, A., Rea, B.R., Benn, D.I., James, M.R, Spagnolo, M., Nanni, U. (2024). Surge initiation at the terminus of Borebreen (Svalbard): Drivers and impact on calving. General Assembly of the European Geosciences Union, EGU24, Vienna.",
+     "t": "Harcourt, W.D., Gajek, W., Pearce, D., Hann, R., Luckman, A., Rea, B.R., Benn, D.I., James, M.R, Spagnolo, M., Nanni, U. (2024). Surge initiation at the terminus of Borebreen (Svalbard): Drivers and impact on calving. General Assembly of the European Geosciences Union, EGU24, Vienna.",
      "links": [
       [
        "Surge initiation at the terminus of Borebreen (Svalbard): Drivers and impact on calving",
@@ -1293,7 +1343,7 @@
     },
     {
      "y": "2020",
-     "t": "Müller, N., Hann, R., Lutz, T. (2020). The Influence of Meteorological Conditions on the Icing Performance Penalties on a UAV Propeller, Deutscher Luft- und Raumfahrtkongress (DLRK), online.",
+     "t": "Müller, N., Hann, R., Lutz, T. (2020). The Influence of Meteorological Conditions on the Icing Performance Penalties on a UAV Propeller. Deutscher Luft- und Raumfahrtkongress (DLRK), online.",
      "links": [
       [
        "The Influence of Meteorological Conditions on the Icing Performance Penalties on a UAV Propeller",
@@ -1409,6 +1459,12 @@
      "entry": true
     },
     {
+     "y": "2015",
+     "t": "Hann, R. (2015). Simulating iced wind turbine noise. Winterwind Conference, Luleå.",
+     "links": [],
+     "entry": true
+    },
+    {
      "y": "2014",
      "t": "Hann, R. (2014). Simulation and validation of the aerodynamic performance of iced wind turbine airfoils. Winterwind Conference, Sundsvall.",
      "links": [],
@@ -1429,8 +1485,30 @@
    "lastYear": "2012"
   },
   "Datasets": {
-   "title": "Datasets (Total: 21 datasets)",
+   "title": "Datasets (Total: 25 datasets)",
    "items": [
+    {
+     "y": "",
+     "t": "Hann, R. (2026). Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.24981527",
+     "links": [
+      [
+       "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
+       "https://doi.org/10.5281/zenodo.24981527"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Løw-Hansen, B., Hann, R., Lindner, M.J. (2026). Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV, Dataset. DataverseNO, Version 1. doi.org/10.18710/NNHVBP",
+     "links": [
+      [
+       "Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV",
+       "https://doi.org/10.18710/NNHVBP"
+      ]
+     ],
+     "entry": true
+    },
     {
      "y": "",
      "t": "Hann, R. (2026). Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.22881363",
@@ -1444,11 +1522,33 @@
     },
     {
      "y": "",
+     "t": "Hann, R. (2026). Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020, Dataset. Zenodo, Version 1. doi.org/ 10.5281/zenodo.25004611",
+     "links": [
+      [
+       "Drone-based mapping of Hiorthhamn, Adventfjorden, Svalbard, 2020",
+       "https://doi.org/10.5281/zenodo.25004611"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
      "t": "Hann, R. (2026). Scientific Applications of Unmanned Vehicles in Svalbard, Dataset, Zenodo, Version 2. doi.org/10.5281/zenodo.17187542",
      "links": [
       [
        "Scientific Applications of Unmanned Vehicles in Svalbard",
        "https://doi.org/10.5281/zenodo.17187542"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Wallisch, J., Hann, R. (2026). Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”, Dataset. DataverseNO, Version 2. doi.org/10.18710/OAY9A2",
+     "links": [
+      [
+       "Background Data for: “UAV Icing: Numerical Simulations of Electrothermal Wing De-icing with Shedding Prediction”",
+       "https://doi.org/10.18710/OAY9A2"
       ]
      ],
      "entry": true
@@ -1665,7 +1765,7 @@
    ]
   },
   "People": {
-   "title": "People – Postdocs (1 postdoc)",
+   "title": "People – Postdocs (2 postdocs)",
    "items": [
     {
      "y": "",
@@ -1681,7 +1781,7 @@
     },
     {
      "y": "",
-     "t": "People – PhD Students (Main supervisor: 6 students, co-supervisor: 3 students)",
+     "t": "People – PhD Students (Main supervisor: 7 students, co-supervisor: 3 students)",
      "links": [],
      "entry": false
     },
@@ -1690,6 +1790,12 @@
      "t": "Current",
      "links": [],
      "entry": false
+    },
+    {
+     "y": "",
+     "t": "Oliver Rapp, Drone mapping application in the Arctic, 2026-2029, NTNU, main supervisor, ongoing.",
+     "links": [],
+     "entry": true
     },
     {
      "y": "",
@@ -1773,7 +1879,7 @@
     },
     {
      "y": "",
-     "t": "People – Master Students (Total: 27 students)",
+     "t": "People – Master Students (Total: 28 students)",
      "links": [],
      "entry": false
     },
@@ -1896,6 +2002,17 @@
       [
        "CFD Simulation of the Air Flow Field around a Ship",
        "https://folk.ntnu.no/richahan/Publications/2022_van_Reen_Thesis.pdf"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Sif Hognadottir, Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions, 2022, NTNU, co-supervisor.",
+     "links": [
+      [
+       "Inner Loop Adaptive Control of Fixed-Wing UAVs in Icing Conditions",
+       "https://hdl.handle.net/11250/3043480"
       ]
      ],
      "entry": true
@@ -2087,7 +2204,7 @@
      "links": [
       [
        "FLYT2201",
-       "https://richahan.folk.ntnu.no/ntnu.edu/studies/courses/FLYT2201"
+       "https://ntnu.edu/studies/courses/FLYT2201"
       ]
      ],
      "entry": true
@@ -2160,10 +2277,10 @@
     },
     {
      "y": "",
-     "t": "Training course on Uncrewed Aerial Vehicles in Svalbard (UAV4Svalbard) – main instructor, Svalbard Integrated Arctic Earth Observing System (SIOS), 2023.",
+     "t": "UAV4Svalbard Training course on Uncrewed Aerial Vehicles in Svalbard (UAV4Svalbard) – main instructor, Svalbard Integrated Arctic Earth Observing System (SIOS), 2023.",
      "links": [
       [
-       "Training course on Uncrewed Aerial Vehicles in Svalbard (UAV4Svalbard)",
+       "UAV4Svalbard",
        "https://sios-svalbard.org/UAV4Svalbard"
       ]
      ],
@@ -2254,18 +2371,39 @@
    ]
   },
   "Funding": {
-   "title": "Funding (16× National: 56.1MNOK & 4× EU: 2.4MEUR)",
+   "title": "Funding (18× National: 58.8MNOK & 4× EU: 2.4MEUR)",
    "items": [
     {
      "y": "",
-     "t": "Clean Aviation, HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-01: Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA). 0.5MEUR total 5.0MEUR). Co-principal investigator.",
-     "links": [],
+     "t": "Svalbard Integrated Arctic Earth Observing System, 2026, Access Call: High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap). 250kNOK. Co-principal investigator.",
+     "links": [
+      [
+       "High-Resolution Drone Mapping of Colesdalen, Svalbard, to Advance Tundra Ecosystem Research (ColesMap).",
+       "https://sios-svalbard.org/RIAccess2026"
+      ]
+     ],
      "entry": true
     },
     {
      "y": "",
-     "t": "Horizon Europe, 2026-2030, HORIZON-INFRA-2025-01-TECH-01: Smart Solutions for Climate/Environment-Neutral Arctic Research Infrastructures (SUSTAIN-ICE). 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
-     "links": [],
+     "t": "Clean Aviation, HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-01: Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA). 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
+     "links": [
+      [
+       "Development and Demonstration of a Smart, Low-power, Hybrid Ice Protection System for Ultra-Efficient Regional Aircraft (DELIA)",
+       "https://doi.org/10.3030/101353981"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "Horizon Europe, 2026-2030, HORIZON-INFRA-2025-01-TECH-01: Advancing Climate-Neutral Research in the Arctic and Sub-Arctic Regions (SUSTAIN-ARCTIC). 0.5MEUR (total 5.0MEUR). Co-principal investigator.",
+     "links": [
+      [
+       "Advancing Climate-Neutral Research in the Arctic and Sub-Arctic Regions (SUSTAIN-ARCTIC)",
+       "https://doi.org/10.3030/101293120"
+      ]
+     ],
      "entry": true
     },
     {
@@ -2292,10 +2430,21 @@
     },
     {
      "y": "",
-     "t": "European Defense Fund, 2024-2027, EDF-2023-DA-C4ISR-TRPAS: Advanced capabilities & Certification for Tactical UAV Systems (ACTUS). 0.6MEUR (total 42.0MEUR). Co-principal investigator.",
+     "t": "Svalbard Integrated Arctic Earth Observing System, 2025, Access Call: Long-term monitoring of Borebreen's surge. 200kNOK. Co-principal investigator.",
      "links": [
       [
-       "Advanced capabilities & Certification for Tactical UAV Systems (ACTUS)",
+       "Long-term monitoring of Borebreen's surge",
+       "https://sios-svalbard.org/RIAccess2025"
+      ]
+     ],
+     "entry": true
+    },
+    {
+     "y": "",
+     "t": "European Defense Fund, 2024-2027, EDF-2023-DA-C4ISR-TRPAS: Advanced Capabilities & Certification for Tactical UAV Systems (ACTUS). 0.6MEUR (total 42.0MEUR). Co-principal investigator.",
+     "links": [
+      [
+       "Advanced Capabilities & Certification for Tactical UAV Systems (ACTUS)",
        "https://defence-industry-space.ec.europa.eu/document/download/8817c0c4-dedb-46e2-9d02-30be8da42b24_en?filename=EDF-2023-DA-C4ISR-TRPAS%20ACTUS.pdf"
       ]
      ],
@@ -2661,7 +2810,7 @@
     },
     {
      "y": "",
-     "t": "Conference host of the 1st and 2nd International Workshop on UAV Icing. 2022 & 2024.",
+     "t": "Conference host of the International Workshop on UAV Icing conference series. 2022, 2024, and 2026.",
      "links": [
       [
        "International Workshop on UAV Icing",
@@ -2847,5 +2996,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Thu, 29 Oct 2026 12:33:10 GMT"
+ "lastModified": "Wed, 09 Dec 2026 14:22:29 GMT"
 }

@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2024-ice-protection-systems
 date: 2024-01-01
 year: 2024
-order: 20
+order: 23
 authors: 'Veronesi, F., Raimondo, M., Mingione, G., Martin, B., <b>Hann, R.</b>, Håkonsen, V., Ki-Han, K., Nogues, J.M., Gagnon, B.'
 venue: 'STO Technical Report, AVT-299 Assessment of Anti-Icing and De-Icing Technologies for Air and Sea Vehicles'
 doi: ''

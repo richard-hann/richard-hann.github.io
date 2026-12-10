@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2016-polychlorinated-biphenyls-in-tree-bark-near-former-manufactu
 date: 2016-01-01
 year: 2016
-order: 89
+order: 91
 authors: 'Hermanson, M. H., <b>Hann, R.</b>, Johnson, G. W.'
 venue: 'Environmental Science & Technology, 50(12), 6207-6215'
 doi: '10.1021/acs.est.6b01053'

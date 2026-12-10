@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2023-uav-icing-development-of-an-ice-protection-system-for-the-pr
 date: 2023-01-01
 year: 2023
-order: 46
+order: 48
 authors: 'Müller, N.C., Løw-Hansen, B., Borup, K.T., <b>Hann, R.</b>'
 venue: 'Cold Regions Science and Technology, 213, 103938'
 doi: '10.1016/j.coldregions.2023.103938'

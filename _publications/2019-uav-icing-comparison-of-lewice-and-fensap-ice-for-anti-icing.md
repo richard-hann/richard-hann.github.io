@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2019-uav-icing-comparison-of-lewice-and-fensap-ice-for-anti-icing
 date: 2019-01-01
 year: 2019
-order: 83
+order: 85
 authors: '<b>Hann, R.</b>'
 venue: 'AIAA 2019-1286. AIAA Scitech Forum'
 doi: '10.2514/6.2019-1286'

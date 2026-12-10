@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2020-atmospheric-deposition-of-organochlorine-pesticides-and-indu
 date: 2020-01-01
 year: 2020
-order: 73
+order: 75
 authors: 'Hermanson, M.H., Isaksson E., <b>Hann, R.</b>, Teixeira C.F., Muir D.C.G.'
 venue: 'Environmental Science & Technology, vol. 54, issue 15, pp. 9265–9273'
 doi: '10.1021/acs.est.0c01537'

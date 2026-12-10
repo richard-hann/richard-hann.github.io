@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2025-uav-icing-icing-effects-on-control-surfaces
 date: 2025-01-01
 year: 2025
-order: 14
+order: 16
 authors: 'Lindner, M., <b>Hann, R.</b>'
 venue: 'AIAA Aviation Forum. AIAA 2025-3388'
 doi: '10.2514/6.2025-3388'

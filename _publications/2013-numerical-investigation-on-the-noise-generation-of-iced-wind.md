@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2013-numerical-investigation-on-the-noise-generation-of-iced-wind
 date: 2013-01-01
 year: 2013
-order: 91
+order: 93
 authors: '<b>Hann, R.</b>, Wolf, A., Bekiropoulos, D., Lutz, T., Krämer, E.'
 venue: 'Winterwind Conference'
 doi: ''

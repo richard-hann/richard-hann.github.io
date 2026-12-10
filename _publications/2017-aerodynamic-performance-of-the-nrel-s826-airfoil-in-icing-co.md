@@ -5,7 +5,7 @@ category: reports
 permalink: /publication/2017-aerodynamic-performance-of-the-nrel-s826-airfoil-in-icing-co
 date: 2017-01-01
 year: 2017
-order: 87
+order: 89
 authors: 'Krøgenes, J., Brandrud, L., <b>Hann, R.</b>, Bartl, J., Bracchi, T., &amp; Sætran, L.'
 venue: 'Wind Energy Science Discussions, 1-17'
 doi: ''

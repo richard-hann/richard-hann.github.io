@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2019-experimental-investigations-of-an-icing-protection-system-fo
 date: 2019-01-01
 year: 2019
-order: 80
+order: 82
 authors: '<b>Hann, R.</b>, Borup, K., Zolich, A., Sorensen, K., Vestad, H., Steinert, M., Johansen, T.A.'
 venue: 'SAE Technical Paper. No. 2019-01-2038'
 doi: '10.4271/2019-01-2038'

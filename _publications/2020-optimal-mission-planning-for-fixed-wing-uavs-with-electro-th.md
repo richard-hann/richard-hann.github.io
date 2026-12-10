@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2020-optimal-mission-planning-for-fixed-wing-uavs-with-electro-th
 date: 2020-01-01
 year: 2020
-order: 76
+order: 78
 authors: 'Narum, E.F.L., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'In 2020 International Conference on Unmanned Aircraft Systems (ICUAS), pp. 651-660, IEEE'
 doi: '10.1109/ICUAS48674.2020.9214054'

@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2019-uav-icing-ice-accretion-experiments-and-validation
 date: 2019-01-01
 year: 2019
-order: 79
+order: 81
 authors: '<b>Hann, R.</b>'
 venue: 'SAE Technical Paper. No. 2019-01-2037'
 doi: '10.4271/2019-01-2037'

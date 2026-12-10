@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-uav-icing-validation-of-an-ice-protection-system-design-for
 date: 2024-01-01
 year: 2024
-order: 25
+order: 28
 authors: 'Müller, N.C., <b>Hann, R.</b>'
 venue: 'AIAA 2024-3568. AIAA Aviation Forum and Ascend'
 doi: '10.2514/6.2024-3568'

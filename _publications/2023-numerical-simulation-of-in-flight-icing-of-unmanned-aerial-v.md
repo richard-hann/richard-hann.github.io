@@ -5,7 +5,7 @@ category: books
 permalink: /publication/2023-numerical-simulation-of-in-flight-icing-of-unmanned-aerial-v
 date: 2023-01-01
 year: 2023
-order: 45
+order: 47
 authors: '<b>Hann, R.</b>'
 venue: 'In: Habashi, W.G. (eds) Handbook of Numerical Simulation of In-Flight Icing. Springer'
 doi: '10.1007/978-3-030-64725-4_12-1'

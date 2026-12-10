@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2022-wind-estimation-with-multirotor-uavs
 date: 2022-01-01
 year: 2022
-order: 52
+order: 54
 authors: 'Meier, K., <b>Hann, R.</b>, Skaloud, J., Garreau, A.'
 venue: 'Atmosphere, 13, 551'
 doi: '10.3390/atmos13040551'

@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2020-experimental-and-numerical-icing-penalties-of-an-s826-airfoi
 date: 2020-01-01
 year: 2020
-order: 75
+order: 77
 authors: '<b>Hann, R.</b>, Hearst, R.J., Sætran, L.R., Bracchi, T.'
 venue: 'Aerospace, 7(4), 46'
 doi: '10.3390/aerospace7040046'

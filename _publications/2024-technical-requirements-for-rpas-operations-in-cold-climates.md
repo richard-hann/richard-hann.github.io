@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2024-technical-requirements-for-rpas-operations-in-cold-climates
 date: 2024-01-01
 year: 2024
-order: 23
+order: 26
 authors: '<b>Hann, R.</b>, Borup, K.T.'
 venue: '20th International Workshop on Atmospheric Icing of Structures (IWAIS)'
 doi: ''

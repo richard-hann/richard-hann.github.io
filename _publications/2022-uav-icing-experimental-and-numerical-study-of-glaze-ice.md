@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2022-uav-icing-experimental-and-numerical-study-of-glaze-ice
 date: 2022-01-01
 year: 2022
-order: 50
+order: 52
 authors: 'Oswald, J.W., Enache, A., <b>Hann, R.</b>, Glabeke, G., Lutz, T.'
 venue: 'AIAA 2022-1976. AIAA SciTech Forum'
 doi: '10.2514/6.2022-1976'

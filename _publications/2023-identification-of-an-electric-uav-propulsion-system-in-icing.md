@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-identification-of-an-electric-uav-propulsion-system-in-icing
 date: 2023-01-01
 year: 2023
-order: 40
+order: 42
 authors: 'Løw-Hansen, B., Müller, N.C., Coates, E., Johansen, T.A., <b>Hann, R.</b>'
 venue: 'SAE International Conference on Icing of Aircraft, Engines, and Structures'
 doi: '10.4271/2023-01-1378'

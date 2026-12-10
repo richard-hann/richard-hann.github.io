@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2023-inner-loop-control-of-fixed-wing-unmanned-aerial-vehicles-in
 date: 2023-01-01
 year: 2023
-order: 35
+order: 37
 authors: 'Högnadottir, S., Gryte, G., <b>Hann, R.</b>, Johansen, T.A.'
 venue: 'AIAA SCITECH Forum. AIAA 2023-1049'
 doi: '10.2514/6.2023-1049'

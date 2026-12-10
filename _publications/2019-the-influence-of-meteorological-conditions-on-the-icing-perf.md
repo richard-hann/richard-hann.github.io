@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2019-the-influence-of-meteorological-conditions-on-the-icing-perf
 date: 2019-01-01
 year: 2019
-order: 81
+order: 83
 authors: 'Fajt, N., <b>Hann, R.</b>, Lutz, T.'
 venue: '8th European Conference for Aeronautics and Aerospace Sciences (EUCASS)'
 doi: '10.13009/EUCASS2019-240'

@@ -5,7 +5,7 @@ category: manuscripts
 permalink: /publication/2020-long-range-path-planning-using-an-aircraft-performance-model
 date: 2020-01-01
 year: 2020
-order: 74
+order: 76
 authors: 'Hovenburg, A.R., Andrade, F.A.A., <b>Hann, R.</b>, Rodin, C.D., Johansen, T.A., Storvold, R.'
 venue: 'IEEE Journal on Miniaturization for Air and Space Systems'
 doi: '10.1109/JMASS.2020.3003833'
