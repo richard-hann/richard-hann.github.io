@@ -5,7 +5,7 @@ category: conferences
 permalink: /publication/2025-exploring-segment-anything-foundation-models-for-out-of-doma
 date: 2025-01-01
 year: 2025
-order: 18
+order: 19
 authors: 'Wallace, S., Durrant, A., Harcourt, W., <b>Hann, R.</b>, Leontidis, G.'
 venue: 'Proceedings of the 6th Northern Lights Deep Learning Conference (NLDL)'
 doi: ''
