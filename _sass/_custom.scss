@@ -202,3 +202,180 @@ table.drone-table {
   a { text-decoration: none; }
   a:hover { text-decoration: underline; }
 }
+
+/* ==========================================================================
+   richardhann.com look (style guide December 2026)
+   Night Navy frame, Archivo for the frame, Source Serif 4 for reading,
+   square corners, flat, lines instead of boxes.
+   ========================================================================== */
+@font-face {
+  font-family: 'Archivo Variable';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource-variable/archivo@5.1.0/files/archivo-latin-wght-normal.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Serif 4 Variable';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.1.0/files/source-serif-4-latin-wght-normal.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Serif 4 Variable';
+  src: url('https://cdn.jsdelivr.net/npm/@fontsource-variable/source-serif-4@5.1.0/files/source-serif-4-latin-wght-italic.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --rh-night: #070e1a;
+  --rh-ink: #0c1a2b;
+  --rh-ink-soft: #24364b;
+  --rh-muted: #4a5b70;
+  --rh-line: #9fb0c6;
+  --rh-line-light: #c9d3de;
+  --rh-link: #173a6b;
+  --rh-link-hover: #070e1a;
+  --rh-sans: 'Archivo Variable', Archivo, 'Segoe UI', system-ui, sans-serif;
+  --rh-serif: 'Source Serif 4 Variable', 'Source Serif 4', Georgia, serif;
+}
+html[data-theme="dark"] {
+  --rh-ink: #ffffff;
+  --rh-ink-soft: #e4e9ef;
+  --rh-muted: #9fb0c6;
+  --rh-line: #4a5b70;
+  --rh-line-light: #24364b;
+  --rh-link: #c9d3de;
+  --rh-link-hover: #ffffff;
+}
+
+body, input, button, select, textarea,
+.page__title, .page__content h1, .page__content h2, .page__content h3,
+.author__name, .masthead, .greedy-nav { font-family: var(--rh-sans); }
+
+/* Links: blue, thin underline; darker and thicker on hover */
+.page__content a, .sidebar a, .page__footer a {
+  color: var(--rh-link);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.18em;
+  &:hover { color: var(--rh-link-hover); text-decoration-thickness: 2px; }
+}
+::selection { background: var(--rh-link); color: #fff; }
+:focus-visible { outline: 2px solid var(--rh-link); outline-offset: 2px; }
+
+/* Top bar in Night Navy */
+.masthead {
+  background: var(--rh-night);
+  border-bottom: 0;
+  &::after { display: none; }
+  html[data-theme="dark"] & { border-bottom: 1px solid #24364b; }
+}
+.greedy-nav {
+  background: var(--rh-night);
+  a { color: #fff; font-weight: 500; letter-spacing: 0; }
+  a:hover { color: #c9d3de; }
+  .visible-links a::before { display: none; }          /* no animated underline */
+  .masthead__menu-item--lg a { font-weight: 700; font-size: 1.05em; letter-spacing: -0.01em; }
+  .masthead__menu-item a, .masthead__menu-item a:visited { color: #fff !important; }
+  .masthead__menu-item.selected a,
+  .masthead__menu-item a[aria-current] {
+    box-shadow: inset 0 -2px 0 #fff;
+  }
+  button { background: transparent; }
+  .navicon, .navicon::before, .navicon::after { background: #fff; }
+  .hidden-links {
+    background: var(--rh-night);
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    a { color: #fff; }
+    &::before, &::after { display: none; }
+  }
+}
+.masthead__menu-item, .greedy-nav .hidden-links li { background-color: transparent; }
+#theme-toggle a, #theme-icon { color: #c9d3de; }
+
+/* Page title and section rules */
+.page__title {
+  color: var(--rh-ink);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+}
+.page__content h2,
+.pubs-year {
+  color: var(--rh-ink);
+  font-family: var(--rh-sans);
+  font-size: 0.82em;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  border-top: 2px solid var(--rh-ink);
+  border-bottom: 0;
+  padding: 0.45em 0 0 0;
+  margin: 1.4em 0 0.55em 0;
+}
+
+/* Reading text in serif: the bio on the main page */
+.page__content > p,
+.page__content > ul > li,
+.author__bio {
+  font-family: var(--rh-serif);
+  color: var(--rh-ink-soft);
+}
+.page__content > p, .page__content > ul > li { line-height: 1.6; }
+.page__content > ul > li strong { font-family: var(--rh-sans); font-weight: 600; color: var(--rh-ink); }
+.pub-summary { font-family: var(--rh-sans); font-weight: 600; color: var(--rh-muted); }
+
+/* Cards become rows separated by thin lines */
+.pub {
+  border-left: 0;
+  border-top: 1px solid var(--rh-line);
+  padding: 0.5em 0 0.55em 0;
+  margin: 0;
+  &:hover { border-left: 0; }
+}
+.pubs-year + .pub,
+.pubs-year + .pubs > .pub:first-child,
+.pubs > .pubs-year + .pub,
+.pubs > .pub:first-child { border-top: 0; padding-top: 0.1em; }
+.pub-title {
+  color: var(--rh-ink);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  a { color: var(--rh-ink); text-decoration: none; }
+  a:hover { color: var(--rh-link); text-decoration: underline; text-decoration-thickness: 1px; }
+}
+.pub-meta { color: var(--rh-ink-soft); }
+.pub-meta em { color: var(--rh-muted); }
+.pub-btn {
+  border-radius: 0;
+  border-color: var(--rh-line-light);
+  color: var(--rh-link) !important;
+  &:hover { border-color: var(--rh-link); }
+}
+.pub-cite-box { border-radius: 0; }
+
+/* Sub-navigation, tables */
+.subnav > a.active { border-color: var(--rh-ink); color: var(--rh-ink) !important; }
+table.drone-table {
+  thead, thead tr { background: transparent; }
+  thead th { border-bottom: 2px solid var(--rh-ink); color: var(--rh-ink); background: transparent; }
+  tr.yr-start td { border-top-color: var(--rh-line); }
+  td.dates { color: var(--rh-muted); }
+}
+ul.folk-list li { font-family: var(--rh-sans); }
+
+/* Sidebar: square photo, plain lines */
+.author__avatar img { border-radius: 0; padding: 0; border: 0; }
+.author__name { color: var(--rh-ink); font-weight: 700; letter-spacing: -0.01em; }
+.author__urls { border-radius: 0; box-shadow: none; }
+.btn, .author__urls-wrapper .btn { border-radius: 0; box-shadow: none; }
+
+/* Footer in Night Navy */
+.page__footer {
+  background: var(--rh-night);
+  color: #c9d3de;
+  footer { color: #c9d3de; }
+  a, .page__footer-copyright { color: #fff; }
+}
