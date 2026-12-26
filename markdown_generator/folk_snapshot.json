@@ -1496,7 +1496,7 @@
    "lastYear": "2012"
   },
   "Datasets": {
-   "title": "Datasets (Total: 28 datasets)",
+   "title": "Datasets (Total: 29 datasets)",
    "items": [
     {
      "y": "",
@@ -1508,6 +1508,17 @@
       ]
      ],
      "entry": false
+    },
+    {
+     "y": "",
+     "t": "Hann, R., Gajek, W., Pearce, D., & Harcourt, W. (2026). Drone-based glacier mapping of Borebreen in Svalbard, spring 2024, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.25632273",
+     "links": [
+      [
+       "Drone-based glacier mapping of Borebreen in Svalbard, spring 2024",
+       "https://doi.org/10.5281/zenodo.25632273"
+      ]
+     ],
+     "entry": true
     },
     {
      "y": "",
@@ -3055,5 +3066,5 @@
   }
  },
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "lastModified": "Mon, 14 Dec 2026 08:02:35 GMT"
+ "lastModified": "Fri, 25 Dec 2026 18:03:09 GMT"
 }

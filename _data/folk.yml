@@ -1,10 +1,11 @@
 {
  "source": "https://richahan.folk.ntnu.no/index.htm",
- "last_modified": "Mon, 14 Dec 2026 08:02:35 GMT",
+ "last_modified": "Fri, 25 Dec 2026 18:03:09 GMT",
  "publications_title": "Publications (Total: 96 / Journal: 27 / Conference: 45 / Book chapters: 1 / Other: 22)",
  "presentations_title": "Presentations and Invited Talks (Total: 53 presentations)",
- "datasets_title": "Datasets (Total: 28 datasets)",
+ "datasets_title": "Datasets (Total: 29 datasets)",
  "datasets": [
+  "<b>Hann, R.</b>, Gajek, W., Pearce, D., &amp; Harcourt, W. (2026). <a href=\"https://doi.org/10.5281/zenodo.25632273\">Drone-based glacier mapping of Borebreen in Svalbard, spring 2024</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.25632273\">doi.org/10.5281/zenodo.25632273</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.24981527\">Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.24981527\">doi.org/10.5281/zenodo.24981527</a></span>",
   "Løw-Hansen, B., <b>Hann, R.</b>, Lindner, M.J. (2026). <a href=\"https://doi.org/10.18710/NNHVBP\">Flight-Test System Identification of Leading-Edge Rime-Ice Effects on a Small Fixed-Wing UAV</a>, Dataset. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/NNHVBP\">doi.org/10.18710/NNHVBP</a></span>",
   "<b>Hann, R.</b> (2026). <a href=\"https://doi.org/10.5281/zenodo.13623723\">Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2026</a>, Dataset. Zenodo, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.5281/zenodo.22881363\">doi.org/10.5281/zenodo.22881363</a></span>",
@@ -35,6 +36,14 @@
   "<b>Hann, R.</b>, Wallisch, J. (2020). <a href=\"https://dataverse.no/dataset.xhtml?persistentId=doi:10.18710/L41IGQ\">UAV Specification Database</a>. DataverseNO, Version 1. <span class=\"pub-doi\"><a href=\"https://doi.org/10.18710/L41IGQ\">doi.org/10.18710/L41IGQ</a></span>"
  ],
  "datasets_cards": [
+  {
+   "title": "Drone-based glacier mapping of Borebreen in Svalbard, spring 2024",
+   "url": "https://doi.org/10.5281/zenodo.25632273",
+   "meta": "<b>Hann, R.</b>, Gajek, W., Pearce, D., &amp; Harcourt, W. · 2026 · <em>Dataset. Zenodo, Version 1</em>",
+   "doi": "10.5281/zenodo.25632273",
+   "cite": "Hann, R., Gajek, W., Pearce, D., &amp; Harcourt, W. (2026). Drone-based glacier mapping of Borebreen in Svalbard, spring 2024, Dataset. Zenodo, Version 1. doi.org/10.5281/zenodo.25632273",
+   "year": "2026"
+  },
   {
    "title": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
    "url": "https://doi.org/10.5281/zenodo.24981527",
