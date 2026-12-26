@@ -1,5 +1,5 @@
 {
- "summary": "37 mapped sites · 19 open datasets · 2019–2026 · newest first",
+ "summary": "38 mapped sites · 20 open datasets · 2019–2026 · newest first",
  "media": [
   {
    "title": "Panorama pictures of Svalbard",
@@ -34,15 +34,15 @@
    "first": false,
    "site": "Bråsvellbreen (Austfonna)",
    "dates": "08.08.2026",
-   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
    "doi": "10.5281/zenodo.24981528"
   },
   {
    "year": "2026",
    "first": false,
-   "site": "Hochstetterbreen (listed as Moltkebreen)",
+   "site": "Hochstetterbreen",
    "dates": "07.08.2026",
-   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
    "doi": "10.5281/zenodo.24981528"
   },
   {
@@ -50,7 +50,7 @@
    "first": false,
    "site": "Negribreen",
    "dates": "07.08.2026",
-   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
    "doi": "10.5281/zenodo.24981528"
   },
   {
@@ -58,14 +58,14 @@
    "first": false,
    "site": "Hornbreen",
    "dates": "05.08.2026",
-   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Moltkebreen, and Austfonna in Svalbard, 2026",
+   "dataset": "Drone-based glacier mapping of Hornbreen, Negribreen, Hochstetterbreen, and Austfonna in Svalbard, 2026",
    "doi": "10.5281/zenodo.24981528"
   },
   {
    "year": "2025",
    "first": true,
    "site": "Borebreen",
-   "dates": "08.09.2025",
+   "dates": "09.08.2025",
    "dataset": "Drone-based glacier mapping of Borebreen in Svalbard, 2025",
    "doi": "10.18710/ZAJLVT"
   },
@@ -96,18 +96,42 @@
   {
    "year": "2024",
    "first": true,
+   "site": "Tunabreen",
+   "dates": "05.09.2024",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13623723"
+  },
+  {
+   "year": "2024",
+   "first": false,
+   "site": "Nordenskiöldbreen",
+   "dates": "29.04.2024",
+   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13623723"
+  },
+  {
+   "year": "2024",
+   "first": false,
+   "site": "Vallåkrabreen (Rindersbukta)",
+   "dates": "10.03.2024",
+   "dataset": "Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
+   "doi": "10.18710/IBBSGD"
+  },
+  {
+   "year": "2024",
+   "first": false,
    "site": "Borebreen",
-   "dates": "24.09.2024",
+   "dates": "14.08.2024, 28.08.2024 & 04.09.2024",
    "dataset": "Drone-based glacier mapping of Borebreen in Svalbard, 2024",
    "doi": "10.5281/zenodo.13837315"
   },
   {
    "year": "2024",
    "first": false,
-   "site": "Tunabreen",
-   "dates": "04.09.2024",
-   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
-   "doi": "10.5281/zenodo.13623723"
+   "site": "Borebreen forefields",
+   "dates": "14.08.2024–04.09.2024",
+   "dataset": "Drone-based geomorphology mapping of Borebreen in Svalbard, 2024",
+   "doi": "10.5281/zenodo.13837009"
   },
   {
    "year": "2024",
@@ -129,25 +153,9 @@
    "year": "2024",
    "first": false,
    "site": "Stubendorffbreen front, Snaddbukta",
-   "dates": "02.05.2024",
+   "dates": "03.05.2024",
    "dataset": "Svalbox-DOM_2024-0016",
    "doi": "10.5281/zenodo.11349483"
-  },
-  {
-   "year": "2024",
-   "first": false,
-   "site": "Nordenskiöldbreen",
-   "dates": "29.04.2024",
-   "dataset": "Drone-based glacier mapping of Nordenskiöldbreen and Tunabreen in Svalbard, 2024",
-   "doi": "10.5281/zenodo.13623723"
-  },
-  {
-   "year": "2024",
-   "first": false,
-   "site": "Vallåkrabreen (Rindersbukta)",
-   "dates": "10.03.2024",
-   "dataset": "Drone-based mapping of surging glaciers in Rindersbukta, Svalbard",
-   "doi": "10.18710/IBBSGD"
   },
   {
    "year": "2023",
@@ -201,7 +209,7 @@
    "year": "2022",
    "first": false,
    "site": "Gruvefjellet",
-   "dates": "spring and summer 2022",
+   "dates": "28.04.2022 & 31.08.2022",
    "dataset": "Drone-based mapping of Gruvefjellet in Spring and Summer for cornice risk assessment",
    "doi": "10.18710/0NO42L"
   },
@@ -209,7 +217,7 @@
    "year": "2021",
    "first": true,
    "site": "Sassendalen",
-   "dates": "mid-July 2021",
+   "dates": "14.07.2021–18.07.2021",
    "dataset": "Drone-based mapping of Sassendalen for reindeer counting in Svalbard",
    "doi": "10.18710/KHQKWH"
   },
@@ -217,7 +225,7 @@
    "year": "2021",
    "first": false,
    "site": "Endalen alluvial fan (Adventdalen)",
-   "dates": "2021",
+   "dates": "07.10.2021",
    "dataset": "Drone-based mapping of the Endalen alluvial fan in Svalbard",
    "doi": "10.18710/AED5GT"
   },
@@ -289,7 +297,7 @@
    "year": "2020",
    "first": false,
    "site": "Lagoon Pingo (Adventdalen)",
-   "dates": "May 2020",
+   "dates": "24.05.2020",
    "dataset": "Drone-based mapping of the Lagoon Pingo in Svalbard",
    "doi": "10.18710/IMPEG8"
   },
@@ -305,7 +313,7 @@
    "year": "2019",
    "first": false,
    "site": "Endalen alluvial fan (Adventdalen)",
-   "dates": "2019",
+   "dates": "26.09.2019",
    "dataset": "Drone-based mapping of the Endalen alluvial fan in Svalbard",
    "doi": "10.18710/AED5GT"
   }
